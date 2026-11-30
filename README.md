@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 21)
-- **Total XP**: 5610 pts
+- **Total XP**: 5650 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 129
+- **Total Quests Solved**: 130
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 113 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 114 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (129 Completed)
+### 📁 Solved Quests Directory (130 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -157,6 +157,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 127 | `🔥 Daily Quests` | **🔥 Quest 4: Maximum Subarray (Kadane's Algorithm) (2026-11-30)** | `Intermediate` | +55 XP | [`daily_2026-11-30_q4.md`](solutions/daily/daily_2026-11-30_q4.md) | ✅ Verified |
 | 128 | `🔥 Daily Quests` | **🔥 Quest 5: Word Frequency Counter (2026-11-30)** | `Beginner` | +40 XP | [`daily_2026-11-30_q5.md`](solutions/daily/daily_2026-11-30_q5.md) | ✅ Verified |
 | 129 | `🔥 Daily Quests` | **🔥 Quest 6: Merge Dictionaries with Value Summing (2026-11-30)** | `Beginner` | +40 XP | [`daily_2026-11-30_q6.md`](solutions/daily/daily_2026-11-30_q6.md) | ✅ Verified |
+| 130 | `🔥 Daily Quests` | **🔥 Quest 7: Extract Domain Names (Regex) (2026-11-30)** | `Beginner` | +40 XP | [`daily_2026-11-30_q7.md`](solutions/daily/daily_2026-11-30_q7.md) | ✅ Verified |
 
 ---
 
