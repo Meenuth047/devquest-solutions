@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 21)
-- **Total XP**: 5570 pts
+- **Total XP**: 5610 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 128
+- **Total Quests Solved**: 129
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 112 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 113 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (128 Completed)
+### 📁 Solved Quests Directory (129 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -156,6 +156,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 126 | `🔥 Daily Quests` | **🔥 Quest 3: Single Number (The XOR Trick) (2026-11-30)** | `Intermediate` | +55 XP | [`daily_2026-11-30_q3.md`](solutions/daily/daily_2026-11-30_q3.md) | ✅ Verified |
 | 127 | `🔥 Daily Quests` | **🔥 Quest 4: Maximum Subarray (Kadane's Algorithm) (2026-11-30)** | `Intermediate` | +55 XP | [`daily_2026-11-30_q4.md`](solutions/daily/daily_2026-11-30_q4.md) | ✅ Verified |
 | 128 | `🔥 Daily Quests` | **🔥 Quest 5: Word Frequency Counter (2026-11-30)** | `Beginner` | +40 XP | [`daily_2026-11-30_q5.md`](solutions/daily/daily_2026-11-30_q5.md) | ✅ Verified |
+| 129 | `🔥 Daily Quests` | **🔥 Quest 6: Merge Dictionaries with Value Summing (2026-11-30)** | `Beginner` | +40 XP | [`daily_2026-11-30_q6.md`](solutions/daily/daily_2026-11-30_q6.md) | ✅ Verified |
 
 ---
 
