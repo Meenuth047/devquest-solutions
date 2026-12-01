@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 22)
-- **Total XP**: 6030 pts
+- **Total XP**: 6070 pts
 - **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 139
+- **Total Quests Solved**: 140
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 123 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 124 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (139 Completed)
+### 📁 Solved Quests Directory (140 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -167,6 +167,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 137 | `🔥 Daily Quests` | **🔥 Quest 4: Climbing Stairs (Dynamic Programming) (2026-12-01)** | `Beginner` | +50 XP | [`daily_2026-12-01_q4.md`](solutions/daily/daily_2026-12-01_q4.md) | ✅ Verified |
 | 138 | `🔥 Daily Quests` | **🔥 Quest 5: Safe List Element Removal (2026-12-01)** | `Beginner` | +35 XP | [`daily_2026-12-01_q5.md`](solutions/daily/daily_2026-12-01_q5.md) | ✅ Verified |
 | 139 | `🔥 Daily Quests` | **🔥 Quest 6: Transpose 2D Matrix (2026-12-01)** | `Beginner` | +40 XP | [`daily_2026-12-01_q6.md`](solutions/daily/daily_2026-12-01_q6.md) | ✅ Verified |
+| 140 | `🔥 Daily Quests` | **🔥 Quest 7: Extract Hex Color Codes (Regex) (2026-12-01)** | `Beginner` | +40 XP | [`daily_2026-12-01_q7.md`](solutions/daily/daily_2026-12-01_q7.md) | ✅ Verified |
 
 ---
 
