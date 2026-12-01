@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 22)
-- **Total XP**: 5860 pts
+- **Total XP**: 5905 pts
 - **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 135
+- **Total Quests Solved**: 136
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 119 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 120 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (135 Completed)
+### 📁 Solved Quests Directory (136 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -163,6 +163,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 133 | `🔥 Daily Quests` | **🔥 Quest 10: Unix Permissions Translator (2026-11-30)** | `Beginner` | +40 XP | [`daily_2026-11-30_q10.md`](solutions/daily/daily_2026-11-30_q10.md) | ✅ Verified |
 | 134 | `🔥 Daily Quests` | **🔥 Quest 1: Squares of a Sorted Array (2026-12-01)** | `Beginner` | +40 XP | [`daily_2026-12-01_q1.md`](solutions/daily/daily_2026-12-01_q1.md) | ✅ Verified |
 | 135 | `🔥 Daily Quests` | **🔥 Quest 2: Valid Palindrome (Alphanumeric) (2026-12-01)** | `Beginner` | +40 XP | [`daily_2026-12-01_q2.md`](solutions/daily/daily_2026-12-01_q2.md) | ✅ Verified |
+| 136 | `🔥 Daily Quests` | **🔥 Quest 3: Missing Number in Range [0, n] (2026-12-01)** | `Beginner` | +45 XP | [`daily_2026-12-01_q3.md`](solutions/daily/daily_2026-12-01_q3.md) | ✅ Verified |
 
 ---
 
