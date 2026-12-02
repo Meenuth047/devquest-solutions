@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 23)
-- **Total XP**: 6500 pts
+- **Total XP**: 6540 pts
 - **Daily Streak**: 3 Days 🔥
-- **Total Quests Solved**: 150
+- **Total Quests Solved**: 151
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 134 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 135 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (150 Completed)
+### 📁 Solved Quests Directory (151 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -178,6 +178,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 148 | `🔥 Daily Quests` | **🔥 Quest 5: Safe Default Arguments Trap (2026-12-02)** | `Beginner` | +40 XP | [`daily_2026-12-02_q5.md`](solutions/daily/daily_2026-12-02_q5.md) | ✅ Verified |
 | 149 | `🔥 Daily Quests` | **🔥 Quest 6: Deep Flatten Arbitrary Nesting (2026-12-02)** | `Intermediate` | +50 XP | [`daily_2026-12-02_q6.md`](solutions/daily/daily_2026-12-02_q6.md) | ✅ Verified |
 | 150 | `🔥 Daily Quests` | **🔥 Quest 7: Extract Markdown Image URLs (Regex) (2026-12-02)** | `Beginner` | +40 XP | [`daily_2026-12-02_q7.md`](solutions/daily/daily_2026-12-02_q7.md) | ✅ Verified |
+| 151 | `🔥 Daily Quests` | **🔥 Quest 8: Validate US Phone Numbers (Regex) (2026-12-02)** | `Beginner` | +40 XP | [`daily_2026-12-02_q8.md`](solutions/daily/daily_2026-12-02_q8.md) | ✅ Verified |
 
 ---
 
