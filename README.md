@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 23)
-- **Total XP**: 6370 pts
+- **Total XP**: 6410 pts
 - **Daily Streak**: 3 Days 🔥
-- **Total Quests Solved**: 147
+- **Total Quests Solved**: 148
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 131 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 132 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (147 Completed)
+### 📁 Solved Quests Directory (148 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -175,6 +175,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 145 | `🔥 Daily Quests` | **🔥 Quest 2: Two Sum (Hash Map O(N)) (2026-12-02)** | `Beginner` | +45 XP | [`daily_2026-12-02_q2.md`](solutions/daily/daily_2026-12-02_q2.md) | ✅ Verified |
 | 146 | `🔥 Daily Quests` | **🔥 Quest 3: Binary Search in Sorted Array (2026-12-02)** | `Beginner` | +40 XP | [`daily_2026-12-02_q3.md`](solutions/daily/daily_2026-12-02_q3.md) | ✅ Verified |
 | 147 | `🔥 Daily Quests` | **🔥 Quest 4: Best Time to Buy and Sell Stock (2026-12-02)** | `Beginner` | +50 XP | [`daily_2026-12-02_q4.md`](solutions/daily/daily_2026-12-02_q4.md) | ✅ Verified |
+| 148 | `🔥 Daily Quests` | **🔥 Quest 5: Safe Default Arguments Trap (2026-12-02)** | `Beginner` | +40 XP | [`daily_2026-12-02_q5.md`](solutions/daily/daily_2026-12-02_q5.md) | ✅ Verified |
 
 ---
 
