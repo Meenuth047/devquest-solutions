@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 23)
-- **Total XP**: 6190 pts
-- **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 143
+- **Total XP**: 6235 pts
+- **Daily Streak**: 3 Days 🔥
+- **Total Quests Solved**: 144
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 127 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 128 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (143 Completed)
+### 📁 Solved Quests Directory (144 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -171,6 +171,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 141 | `🔥 Daily Quests` | **🔥 Quest 8: Extract Markdown Links (Regex) (2026-12-01)** | `Beginner` | +40 XP | [`daily_2026-12-01_q8.md`](solutions/daily/daily_2026-12-01_q8.md) | ✅ Verified |
 | 142 | `🔥 Daily Quests` | **🔥 Quest 9: Count Orders by Status (SQL) (2026-12-01)** | `Beginner` | +40 XP | [`daily_2026-12-01_q9.md`](solutions/daily/daily_2026-12-01_q9.md) | ✅ Verified |
 | 143 | `🔥 Daily Quests` | **🔥 Quest 10: Deduplicate List Preserving Order (2026-12-01)** | `Beginner` | +40 XP | [`daily_2026-12-01_q10.md`](solutions/daily/daily_2026-12-01_q10.md) | ✅ Verified |
+| 144 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-12-02)** | `Beginner` | +45 XP | [`daily_2026-12-02_q1.md`](solutions/daily/daily_2026-12-02_q1.md) | ✅ Verified |
 
 ---
 
@@ -186,4 +187,4 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-*Generated automatically by [DevQuest TUI](https://github.com/meenuth047/devquest-solutions) on 2026-12-01*
+*Generated automatically by [DevQuest TUI](https://github.com/meenuth047/devquest-solutions) on 2026-12-02*
