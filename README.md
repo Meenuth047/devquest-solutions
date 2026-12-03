@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 24)
-- **Total XP**: 6865 pts
+- **Total XP**: 6900 pts
 - **Daily Streak**: 4 Days 🔥
-- **Total Quests Solved**: 158
+- **Total Quests Solved**: 159
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 142 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 143 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (158 Completed)
+### 📁 Solved Quests Directory (159 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -186,6 +186,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 156 | `🔥 Daily Quests` | **🔥 Quest 3: Brian Kernighan's Bit Counter (2026-12-03)** | `Intermediate` | +45 XP | [`daily_2026-12-03_q3.md`](solutions/daily/daily_2026-12-03_q3.md) | ✅ Verified |
 | 157 | `🔥 Daily Quests` | **🔥 Quest 4: Majority Element (Boyer-Moore Voting) (2026-12-03)** | `Intermediate` | +55 XP | [`daily_2026-12-03_q4.md`](solutions/daily/daily_2026-12-03_q4.md) | ✅ Verified |
 | 158 | `🔥 Daily Quests` | **🔥 Quest 5: Fix the Sublist Chunker (2026-12-03)** | `Beginner` | +40 XP | [`daily_2026-12-03_q5.md`](solutions/daily/daily_2026-12-03_q5.md) | ✅ Verified |
+| 159 | `🔥 Daily Quests` | **🔥 Quest 6: Invert Dictionary Keys and Values (2026-12-03)** | `Beginner` | +35 XP | [`daily_2026-12-03_q6.md`](solutions/daily/daily_2026-12-03_q6.md) | ✅ Verified |
 
 ---
 
