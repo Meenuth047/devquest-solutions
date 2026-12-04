@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 25)
-- **Total XP**: 7270 pts
+- **Total XP**: 7310 pts
 - **Daily Streak**: 5 Days 🔥
-- **Total Quests Solved**: 168
+- **Total Quests Solved**: 169
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 152 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 153 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (168 Completed)
+### 📁 Solved Quests Directory (169 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -196,6 +196,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 166 | `🔥 Daily Quests` | **🔥 Quest 3: Check Power of Two (2026-12-04)** | `Beginner` | +35 XP | [`daily_2026-12-04_q3.md`](solutions/daily/daily_2026-12-04_q3.md) | ✅ Verified |
 | 167 | `🔥 Daily Quests` | **🔥 Quest 4: Find Pivot Index (Prefix Sums) (2026-12-04)** | `Intermediate` | +45 XP | [`daily_2026-12-04_q4.md`](solutions/daily/daily_2026-12-04_q4.md) | ✅ Verified |
 | 168 | `🔥 Daily Quests` | **🔥 Quest 5: Word Frequency Counter (2026-12-04)** | `Beginner` | +40 XP | [`daily_2026-12-04_q5.md`](solutions/daily/daily_2026-12-04_q5.md) | ✅ Verified |
+| 169 | `🔥 Daily Quests` | **🔥 Quest 6: Merge Dictionaries with Value Summing (2026-12-04)** | `Beginner` | +40 XP | [`daily_2026-12-04_q6.md`](solutions/daily/daily_2026-12-04_q6.md) | ✅ Verified |
 
 ---
 
