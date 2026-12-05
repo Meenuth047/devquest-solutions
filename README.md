@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 27)
-- **Total XP**: 7785 pts
+- **Total XP**: 7825 pts
 - **Daily Streak**: 6 Days 🔥
-- **Total Quests Solved**: 180
+- **Total Quests Solved**: 181
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 164 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 165 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (180 Completed)
+### 📁 Solved Quests Directory (181 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -208,6 +208,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 178 | `🔥 Daily Quests` | **🔥 Quest 5: Safe List Element Removal (2026-12-05)** | `Beginner` | +35 XP | [`daily_2026-12-05_q5.md`](solutions/daily/daily_2026-12-05_q5.md) | ✅ Verified |
 | 179 | `🔥 Daily Quests` | **🔥 Quest 6: Transpose 2D Matrix (2026-12-05)** | `Beginner` | +40 XP | [`daily_2026-12-05_q6.md`](solutions/daily/daily_2026-12-05_q6.md) | ✅ Verified |
 | 180 | `🔥 Daily Quests` | **🔥 Quest 7: Extract Domain Names (Regex) (2026-12-05)** | `Beginner` | +40 XP | [`daily_2026-12-05_q7.md`](solutions/daily/daily_2026-12-05_q7.md) | ✅ Verified |
+| 181 | `🔥 Daily Quests` | **🔥 Quest 8: Validate US Phone Numbers (Regex) (2026-12-05)** | `Beginner` | +40 XP | [`daily_2026-12-05_q8.md`](solutions/daily/daily_2026-12-05_q8.md) | ✅ Verified |
 
 ---
 
