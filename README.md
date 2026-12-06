@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Terminal Hacker (Level 6)
-- **Total XP**: 1035 pts
+- **Total XP**: 1080 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 23
+- **Total Quests Solved**: 24
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 23 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 24 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (23 Completed)
+### 📁 Solved Quests Directory (24 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -51,6 +51,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 21 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Domain Names (Regex) (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q21.md`](solutions/daily/daily_2026-12-06_q21.md) | ✅ Verified |
 | 22 | `🔥 Daily Quests` | **🔥 Quest 22: Extract Markdown Image URLs (Regex) (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q22.md`](solutions/daily/daily_2026-12-06_q22.md) | ✅ Verified |
 | 23 | `🔥 Daily Quests` | **🔥 Quest 23: Extract ISO Dates (Regex) (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q23.md`](solutions/daily/daily_2026-12-06_q23.md) | ✅ Verified |
+| 24 | `🔥 Daily Quests` | **🔥 Quest 24: Validate IPv4 Addresses (Regex) (2026-12-06)** | `Intermediate` | +45 XP | [`daily_2026-12-06_q24.md`](solutions/daily/daily_2026-12-06_q24.md) | ✅ Verified |
 
 ---
 
