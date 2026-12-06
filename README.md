@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Terminal Hacker (Level 7)
-- **Total XP**: 1260 pts
+- **Total XP**: 1310 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 28
+- **Total Quests Solved**: 29
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 28 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 29 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (28 Completed)
+### 📁 Solved Quests Directory (29 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -56,6 +56,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 26 | `🔥 Daily Quests` | **🔥 Quest 26: Find Duplicate Emails (SQL) (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q26.md`](solutions/daily/daily_2026-12-06_q26.md) | ✅ Verified |
 | 27 | `🔥 Daily Quests` | **🔥 Quest 27: High-Value Top Spenders (SQL) (2026-12-06)** | `Intermediate` | +45 XP | [`daily_2026-12-06_q27.md`](solutions/daily/daily_2026-12-06_q27.md) | ✅ Verified |
 | 28 | `🔥 Daily Quests` | **🔥 Quest 28: Second Highest Salary (SQL) (2026-12-06)** | `Intermediate` | +50 XP | [`daily_2026-12-06_q28.md`](solutions/daily/daily_2026-12-06_q28.md) | ✅ Verified |
+| 29 | `🔥 Daily Quests` | **🔥 Quest 29: Average Salary by Department (SQL) (2026-12-06)** | `Intermediate` | +50 XP | [`daily_2026-12-06_q29.md`](solutions/daily/daily_2026-12-06_q29.md) | ✅ Verified |
 
 ---
 
