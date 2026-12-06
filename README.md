@@ -5,15 +5,15 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 ---
 
 ### 🏆 Player Profile & Stats
-- **Rank**: Script Novice (Level 2)
-- **Total XP**: 215 pts
+- **Rank**: Syntax Adept (Level 3)
+- **Total XP**: 260 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 5
+- **Total Quests Solved**: 6
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 5 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 6 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (5 Completed)
+### 📁 Solved Quests Directory (6 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -33,6 +33,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 3 | `🔥 Daily Quests` | **🔥 Quest 3: Squares of a Sorted Array (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q3.md`](solutions/daily/daily_2026-12-06_q3.md) | ✅ Verified |
 | 4 | `🔥 Daily Quests` | **🔥 Quest 4: Longest Common Prefix (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q4.md`](solutions/daily/daily_2026-12-06_q4.md) | ✅ Verified |
 | 5 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q5.md`](solutions/daily/daily_2026-12-06_q5.md) | ✅ Verified |
+| 6 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q6.md`](solutions/daily/daily_2026-12-06_q6.md) | ✅ Verified |
 
 ---
 
