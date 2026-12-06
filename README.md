@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Syntax Adept (Level 5)
-- **Total XP**: 655 pts
+- **Total XP**: 710 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 14
+- **Total Quests Solved**: 15
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 14 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 15 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (14 Completed)
+### 📁 Solved Quests Directory (15 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -42,6 +42,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 12 | `🔥 Daily Quests` | **🔥 Quest 12: Climbing Stairs (Dynamic Programming) (2026-12-06)** | `Beginner` | +50 XP | [`daily_2026-12-06_q12.md`](solutions/daily/daily_2026-12-06_q12.md) | ✅ Verified |
 | 13 | `🔥 Daily Quests` | **🔥 Quest 13: Majority Element (Boyer-Moore Voting) (2026-12-06)** | `Intermediate` | +55 XP | [`daily_2026-12-06_q13.md`](solutions/daily/daily_2026-12-06_q13.md) | ✅ Verified |
 | 14 | `🔥 Daily Quests` | **🔥 Quest 14: Valid Matching Parentheses (2026-12-06)** | `Intermediate` | +50 XP | [`daily_2026-12-06_q14.md`](solutions/daily/daily_2026-12-06_q14.md) | ✅ Verified |
+| 15 | `🔥 Daily Quests` | **🔥 Quest 15: Top K Frequent Elements (2026-12-06)** | `Intermediate` | +55 XP | [`daily_2026-12-06_q15.md`](solutions/daily/daily_2026-12-06_q15.md) | ✅ Verified |
 
 ---
 
