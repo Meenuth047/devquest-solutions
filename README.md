@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Syntax Adept (Level 3)
-- **Total XP**: 260 pts
+- **Total XP**: 305 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 6
+- **Total Quests Solved**: 7
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 6 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 7 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (6 Completed)
+### 📁 Solved Quests Directory (7 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -34,6 +34,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 4 | `🔥 Daily Quests` | **🔥 Quest 4: Longest Common Prefix (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q4.md`](solutions/daily/daily_2026-12-06_q4.md) | ✅ Verified |
 | 5 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q5.md`](solutions/daily/daily_2026-12-06_q5.md) | ✅ Verified |
 | 6 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q6.md`](solutions/daily/daily_2026-12-06_q6.md) | ✅ Verified |
+| 7 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q7.md`](solutions/daily/daily_2026-12-06_q7.md) | ✅ Verified |
 
 ---
 
