@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Syntax Adept (Level 3)
-- **Total XP**: 360 pts
+- **Total XP**: 400 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 8
+- **Total Quests Solved**: 9
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 8 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 9 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (8 Completed)
+### 📁 Solved Quests Directory (9 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -36,6 +36,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 6 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q6.md`](solutions/daily/daily_2026-12-06_q6.md) | ✅ Verified |
 | 7 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q7.md`](solutions/daily/daily_2026-12-06_q7.md) | ✅ Verified |
 | 8 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-12-06)** | `Intermediate` | +55 XP | [`daily_2026-12-06_q8.md`](solutions/daily/daily_2026-12-06_q8.md) | ✅ Verified |
+| 9 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q9.md`](solutions/daily/daily_2026-12-06_q9.md) | ✅ Verified |
 
 ---
 
