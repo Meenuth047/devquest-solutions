@@ -5,15 +5,15 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 ---
 
 ### 🏆 Player Profile & Stats
-- **Rank**: Script Novice (Level 1)
-- **Total XP**: 90 pts
+- **Rank**: Script Novice (Level 2)
+- **Total XP**: 130 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 2
+- **Total Quests Solved**: 3
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 2 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 3 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,12 +24,13 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (2 Completed)
+### 📁 Solved Quests Directory (3 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
 | 1 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q1.md`](solutions/daily/daily_2026-12-06_q1.md) | ✅ Verified |
 | 2 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q2.md`](solutions/daily/daily_2026-12-06_q2.md) | ✅ Verified |
+| 3 | `🔥 Daily Quests` | **🔥 Quest 3: Squares of a Sorted Array (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q3.md`](solutions/daily/daily_2026-12-06_q3.md) | ✅ Verified |
 
 ---
 
