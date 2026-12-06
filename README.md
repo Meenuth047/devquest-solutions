@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Syntax Adept (Level 4)
-- **Total XP**: 500 pts
+- **Total XP**: 550 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 11
+- **Total Quests Solved**: 12
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 11 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 12 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (11 Completed)
+### 📁 Solved Quests Directory (12 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -39,6 +39,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 9 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q9.md`](solutions/daily/daily_2026-12-06_q9.md) | ✅ Verified |
 | 10 | `🔥 Daily Quests` | **🔥 Quest 10: Brian Kernighan's Bit Counter (2026-12-06)** | `Intermediate` | +45 XP | [`daily_2026-12-06_q10.md`](solutions/daily/daily_2026-12-06_q10.md) | ✅ Verified |
 | 11 | `🔥 Daily Quests` | **🔥 Quest 11: Maximum Subarray (Kadane's Algorithm) (2026-12-06)** | `Intermediate` | +55 XP | [`daily_2026-12-06_q11.md`](solutions/daily/daily_2026-12-06_q11.md) | ✅ Verified |
+| 12 | `🔥 Daily Quests` | **🔥 Quest 12: Climbing Stairs (Dynamic Programming) (2026-12-06)** | `Beginner` | +50 XP | [`daily_2026-12-06_q12.md`](solutions/daily/daily_2026-12-06_q12.md) | ✅ Verified |
 
 ---
 
