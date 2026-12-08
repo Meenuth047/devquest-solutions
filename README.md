@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 30)
-- **Total XP**: 9270 pts
+- **Total XP**: 9315 pts
 - **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 214
+- **Total Quests Solved**: 215
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 198 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 199 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (214 Completed)
+### 📁 Solved Quests Directory (215 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -242,6 +242,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 212 | `🔥 Daily Quests` | **🔥 Quest 29: Top 3 Student Scores (SQL) (2026-12-07)** | `Beginner` | +45 XP | [`daily_2026-12-07_q29.md`](solutions/daily/daily_2026-12-07_q29.md) | ✅ Verified |
 | 213 | `🔥 Daily Quests` | **🔥 Quest 30: Deduplicate List Preserving Order (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q30.md`](solutions/daily/daily_2026-12-07_q30.md) | ✅ Verified |
 | 214 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-12-08)** | `Beginner` | +45 XP | [`daily_2026-12-08_q1.md`](solutions/daily/daily_2026-12-08_q1.md) | ✅ Verified |
+| 215 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-12-08)** | `Beginner` | +45 XP | [`daily_2026-12-08_q2.md`](solutions/daily/daily_2026-12-08_q2.md) | ✅ Verified |
 
 ---
 
