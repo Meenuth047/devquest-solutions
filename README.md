@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 36)
-- **Total XP**: 11520 pts
+- **Total XP**: 11560 pts
 - **Daily Streak**: 3 Days 🔥
-- **Total Quests Solved**: 264
+- **Total Quests Solved**: 265
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 248 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 249 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (264 Completed)
+### 📁 Solved Quests Directory (265 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -292,6 +292,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 262 | `🔥 Daily Quests` | **🔥 Quest 19: Merge Dictionaries with Value Summing (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q19.md`](solutions/daily/daily_2026-12-09_q19.md) | ✅ Verified |
 | 263 | `🔥 Daily Quests` | **🔥 Quest 20: Run-Length String Encoding (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q20.md`](solutions/daily/daily_2026-12-09_q20.md) | ✅ Verified |
 | 264 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Hex Color Codes (Regex) (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q21.md`](solutions/daily/daily_2026-12-09_q21.md) | ✅ Verified |
+| 265 | `🔥 Daily Quests` | **🔥 Quest 22: Extract Hashtags from Text (Regex) (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q22.md`](solutions/daily/daily_2026-12-09_q22.md) | ✅ Verified |
 
 ---
 
