@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 36)
-- **Total XP**: 11600 pts
+- **Total XP**: 11645 pts
 - **Daily Streak**: 3 Days 🔥
-- **Total Quests Solved**: 266
+- **Total Quests Solved**: 267
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 250 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 251 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (266 Completed)
+### 📁 Solved Quests Directory (267 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -294,6 +294,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 264 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Hex Color Codes (Regex) (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q21.md`](solutions/daily/daily_2026-12-09_q21.md) | ✅ Verified |
 | 265 | `🔥 Daily Quests` | **🔥 Quest 22: Extract Hashtags from Text (Regex) (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q22.md`](solutions/daily/daily_2026-12-09_q22.md) | ✅ Verified |
 | 266 | `🔥 Daily Quests` | **🔥 Quest 23: Extract Email Addresses (Regex) (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q23.md`](solutions/daily/daily_2026-12-09_q23.md) | ✅ Verified |
+| 267 | `🔥 Daily Quests` | **🔥 Quest 24: Validate Semantic Versions (Regex) (2026-12-09)** | `Intermediate` | +45 XP | [`daily_2026-12-09_q24.md`](solutions/daily/daily_2026-12-09_q24.md) | ✅ Verified |
 
 ---
 
