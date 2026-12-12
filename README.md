@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Byte Sorcerer (Level 12)
-- **Total XP**: 2660 pts
+- **Total XP**: 2700 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 59
+- **Total Quests Solved**: 60
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 59 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 60 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (59 Completed)
+### 📁 Solved Quests Directory (60 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -87,6 +87,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 57 | `🔥 Daily Quests` | **🔥 Quest 27: High-Value Top Spenders (SQL) (2026-12-12)** | `Intermediate` | +45 XP | [`daily_2026-12-12_q27.md`](solutions/daily/daily_2026-12-12_q27.md) | ✅ Verified |
 | 58 | `🔥 Daily Quests` | **🔥 Quest 28: Second Highest Salary (SQL) (2026-12-12)** | `Intermediate` | +50 XP | [`daily_2026-12-12_q28.md`](solutions/daily/daily_2026-12-12_q28.md) | ✅ Verified |
 | 59 | `🔥 Daily Quests` | **🔥 Quest 29: Average Salary by Department (SQL) (2026-12-12)** | `Intermediate` | +50 XP | [`daily_2026-12-12_q29.md`](solutions/daily/daily_2026-12-12_q29.md) | ✅ Verified |
+| 60 | `🔥 Daily Quests` | **🔥 Quest 30: Unix Permissions Translator (2026-12-12)** | `Beginner` | +40 XP | [`daily_2026-12-12_q30.md`](solutions/daily/daily_2026-12-12_q30.md) | ✅ Verified |
 
 ---
 
