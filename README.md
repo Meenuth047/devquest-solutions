@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Terminal Hacker (Level 9)
-- **Total XP**: 1750 pts
+- **Total XP**: 1795 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 39
+- **Total Quests Solved**: 40
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 39 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 40 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (39 Completed)
+### 📁 Solved Quests Directory (40 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -67,6 +67,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 37 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-12-12)** | `Beginner` | +45 XP | [`daily_2026-12-12_q7.md`](solutions/daily/daily_2026-12-12_q7.md) | ✅ Verified |
 | 38 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-12-12)** | `Intermediate` | +55 XP | [`daily_2026-12-12_q8.md`](solutions/daily/daily_2026-12-12_q8.md) | ✅ Verified |
 | 39 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-12-12)** | `Beginner` | +40 XP | [`daily_2026-12-12_q9.md`](solutions/daily/daily_2026-12-12_q9.md) | ✅ Verified |
+| 40 | `🔥 Daily Quests` | **🔥 Quest 10: Brian Kernighan's Bit Counter (2026-12-12)** | `Intermediate` | +45 XP | [`daily_2026-12-12_q10.md`](solutions/daily/daily_2026-12-12_q10.md) | ✅ Verified |
 
 ---
 
