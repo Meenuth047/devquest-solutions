@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Byte Sorcerer (Level 12)
-- **Total XP**: 2515 pts
+- **Total XP**: 2560 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 56
+- **Total Quests Solved**: 57
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 56 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 57 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (56 Completed)
+### 📁 Solved Quests Directory (57 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -84,6 +84,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 54 | `🔥 Daily Quests` | **🔥 Quest 24: Validate IPv4 Addresses (Regex) (2026-12-12)** | `Intermediate` | +45 XP | [`daily_2026-12-12_q24.md`](solutions/daily/daily_2026-12-12_q24.md) | ✅ Verified |
 | 55 | `🔥 Daily Quests` | **🔥 Quest 25: Extract Markdown Links (Regex) (2026-12-12)** | `Beginner` | +40 XP | [`daily_2026-12-12_q25.md`](solutions/daily/daily_2026-12-12_q25.md) | ✅ Verified |
 | 56 | `🔥 Daily Quests` | **🔥 Quest 26: Find Duplicate Emails (SQL) (2026-12-12)** | `Beginner` | +45 XP | [`daily_2026-12-12_q26.md`](solutions/daily/daily_2026-12-12_q26.md) | ✅ Verified |
+| 57 | `🔥 Daily Quests` | **🔥 Quest 27: High-Value Top Spenders (SQL) (2026-12-12)** | `Intermediate` | +45 XP | [`daily_2026-12-12_q27.md`](solutions/daily/daily_2026-12-12_q27.md) | ✅ Verified |
 
 ---
 
