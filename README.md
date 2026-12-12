@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Byte Sorcerer (Level 11)
-- **Total XP**: 2305 pts
+- **Total XP**: 2345 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 51
+- **Total Quests Solved**: 52
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 51 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 52 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (51 Completed)
+### 📁 Solved Quests Directory (52 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -79,6 +79,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 49 | `🔥 Daily Quests` | **🔥 Quest 19: Invert Dictionary Keys and Values (2026-12-12)** | `Beginner` | +35 XP | [`daily_2026-12-12_q19.md`](solutions/daily/daily_2026-12-12_q19.md) | ✅ Verified |
 | 50 | `🔥 Daily Quests` | **🔥 Quest 20: Transpose 2D Matrix (2026-12-12)** | `Beginner` | +40 XP | [`daily_2026-12-12_q20.md`](solutions/daily/daily_2026-12-12_q20.md) | ✅ Verified |
 | 51 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Domain Names (Regex) (2026-12-12)** | `Beginner` | +40 XP | [`daily_2026-12-12_q21.md`](solutions/daily/daily_2026-12-12_q21.md) | ✅ Verified |
+| 52 | `🔥 Daily Quests` | **🔥 Quest 22: Extract Markdown Image URLs (Regex) (2026-12-12)** | `Beginner` | +40 XP | [`daily_2026-12-12_q22.md`](solutions/daily/daily_2026-12-12_q22.md) | ✅ Verified |
 
 ---
 
