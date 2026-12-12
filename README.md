@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Terminal Hacker (Level 8)
-- **Total XP**: 1395 pts
+- **Total XP**: 1440 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 31
+- **Total Quests Solved**: 32
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 31 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 32 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (31 Completed)
+### 📁 Solved Quests Directory (32 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -59,6 +59,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 29 | `🔥 Daily Quests` | **🔥 Quest 29: Average Salary by Department (SQL) (2026-12-06)** | `Intermediate` | +50 XP | [`daily_2026-12-06_q29.md`](solutions/daily/daily_2026-12-06_q29.md) | ✅ Verified |
 | 30 | `🔥 Daily Quests` | **🔥 Quest 30: Unix Permissions Translator (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q30.md`](solutions/daily/daily_2026-12-06_q30.md) | ✅ Verified |
 | 31 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-12-12)** | `Beginner` | +45 XP | [`daily_2026-12-12_q1.md`](solutions/daily/daily_2026-12-12_q1.md) | ✅ Verified |
+| 32 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-12-12)** | `Beginner` | +45 XP | [`daily_2026-12-12_q2.md`](solutions/daily/daily_2026-12-12_q2.md) | ✅ Verified |
 
 ---
 
