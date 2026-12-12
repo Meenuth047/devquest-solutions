@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Byte Sorcerer (Level 11)
-- **Total XP**: 2385 pts
+- **Total XP**: 2430 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 53
+- **Total Quests Solved**: 54
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 53 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 54 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (53 Completed)
+### 📁 Solved Quests Directory (54 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -81,6 +81,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 51 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Domain Names (Regex) (2026-12-12)** | `Beginner` | +40 XP | [`daily_2026-12-12_q21.md`](solutions/daily/daily_2026-12-12_q21.md) | ✅ Verified |
 | 52 | `🔥 Daily Quests` | **🔥 Quest 22: Extract Markdown Image URLs (Regex) (2026-12-12)** | `Beginner` | +40 XP | [`daily_2026-12-12_q22.md`](solutions/daily/daily_2026-12-12_q22.md) | ✅ Verified |
 | 53 | `🔥 Daily Quests` | **🔥 Quest 23: Extract ISO Dates (Regex) (2026-12-12)** | `Beginner` | +40 XP | [`daily_2026-12-12_q23.md`](solutions/daily/daily_2026-12-12_q23.md) | ✅ Verified |
+| 54 | `🔥 Daily Quests` | **🔥 Quest 24: Validate IPv4 Addresses (Regex) (2026-12-12)** | `Intermediate` | +45 XP | [`daily_2026-12-12_q24.md`](solutions/daily/daily_2026-12-12_q24.md) | ✅ Verified |
 
 ---
 
