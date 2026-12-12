@@ -5,332 +5,60 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 ---
 
 ### 🏆 Player Profile & Stats
-- **Rank**: Grand Architect (Level 39)
-- **Total XP**: 13215 pts
+- **Rank**: Terminal Hacker (Level 8)
+- **Total XP**: 1395 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 303
+- **Total Quests Solved**: 31
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 287 Daily Quests Completed 🔥
-- **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
-- **🐍 Python Mastery**: 3/3 Quests (100%) ✅
-- **🔍 SQL Detective**: 1/1 Quests (100%) ✅
-- **🐧 Linux & Shell**: 1/1 Quests (100%) ✅
-- **⚡ JavaScript Drills**: 1/1 Quests (100%) ✅
-- **⚙️ C / C++ Bits**: 1/1 Quests (100%) ✅
-- **🎯 Regex Golf**: 2/2 Quests (100%) ✅
+- **🔥 Daily Quests**: 31 Daily Quests Completed 🔥
+- **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
+- **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
+- **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
+- **🐧 Linux & Shell**: 0/1 Quests (0%) ⏳
+- **⚡ JavaScript Drills**: 0/1 Quests (0%) ⏳
+- **⚙️ C / C++ Bits**: 0/1 Quests (0%) ⏳
+- **🎯 Regex Golf**: 0/2 Quests (0%) ⏳
 
 ---
 
-### 📁 Solved Quests Directory (303 Completed)
+### 📁 Solved Quests Directory (31 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
-| 1 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-10-16)** | `Beginner` | +45 XP | [`daily_2026-10-16_q1.md`](solutions/daily/daily_2026-10-16_q1.md) | ✅ Verified |
-| 2 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-10-22)** | `Beginner` | +45 XP | [`daily_2026-10-22_q1.md`](solutions/daily/daily_2026-10-22_q1.md) | ✅ Verified |
-| 3 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-10-22)** | `Beginner` | +40 XP | [`daily_2026-10-22_q7.md`](solutions/daily/daily_2026-10-22_q7.md) | ✅ Verified |
-| 4 | `DSA` | **Day 1: Array Traversal & Running Sum** | `Beginner` | +30 XP | [`dsa_01_running_sum.md`](solutions/dsa/dsa_01_running_sum.md) | ✅ Verified |
-| 5 | `DSA` | **Day 2: Two-Pointer Technique (Reverse List)** | `Beginner` | +35 XP | [`dsa_02_two_pointer_reverse.md`](solutions/dsa/dsa_02_two_pointer_reverse.md) | ✅ Verified |
-| 6 | `DSA` | **Day 3: Hash Maps for O(1) Lookup (Two Sum)** | `Beginner` | +40 XP | [`dsa_03_two_sum_hashmap.md`](solutions/dsa/dsa_03_two_sum_hashmap.md) | ✅ Verified |
-| 7 | `DSA` | **Day 4: Frequency Counting (First Unique Character)** | `Intermediate` | +40 XP | [`dsa_04_first_unique_char.md`](solutions/dsa/dsa_04_first_unique_char.md) | ✅ Verified |
-| 8 | `DSA` | **Day 5: Stacks (Valid Matching Brackets)** | `Intermediate` | +45 XP | [`dsa_05_valid_parentheses.md`](solutions/dsa/dsa_05_valid_parentheses.md) | ✅ Verified |
-| 9 | `DSA` | **Day 6: Divide & Conquer (Binary Search)** | `Intermediate` | +50 XP | [`dsa_06_binary_search.md`](solutions/dsa/dsa_06_binary_search.md) | ✅ Verified |
-| 10 | `DSA` | **Day 7: Kadane's Algorithm (Max Subarray Sum)** | `Intermediate` | +55 XP | [`dsa_07_kadanes_max_subarray.md`](solutions/dsa/dsa_07_kadanes_max_subarray.md) | ✅ Verified |
-| 11 | `Python` | **The Mutable Default Argument Trap** | `Intermediate` | +40 XP | [`py_02_default_arg_trap.md`](solutions/python/py_02_default_arg_trap.md) | ✅ Verified |
-| 12 | `Python` | **Deep Flatten Arbitrary Nesting** | `Intermediate` | +50 XP | [`py_03_deep_flatten.md`](solutions/python/py_03_deep_flatten.md) | ✅ Verified |
-| 13 | `SQL` | **High-Value Customers** | `Beginner` | +35 XP | [`sql_01_top_spenders.md`](solutions/sql/sql_01_top_spenders.md) | ✅ Verified |
-| 14 | `Linux` | **Unix Permissions Translator** | `Beginner` | +30 XP | [`sh_01_octal_permissions.md`](solutions/linux/sh_01_octal_permissions.md) | ✅ Verified |
-| 15 | `JavaScript` | **Deduplicate Array Preserving Order** | `Beginner` | +30 XP | [`js_01_array_dedup.md`](solutions/javascript/js_01_array_dedup.md) | ✅ Verified |
-| 16 | `C / C++` | **Brian Kernighan's Bit Counter** | `Intermediate` | +45 XP | [`cpp_01_count_set_bits.md`](solutions/cpp/cpp_01_count_set_bits.md) | ✅ Verified |
-| 17 | `Regex` | **Validate IPv4 Addresses** | `Beginner` | +30 XP | [`rg_01_ipv4.md`](solutions/regex/rg_01_ipv4.md) | ✅ Verified |
-| 18 | `Regex` | **Extract Markdown Link URLs** | `Intermediate` | +40 XP | [`rg_02_markdown_links.md`](solutions/regex/rg_02_markdown_links.md) | ✅ Verified |
-| 19 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-10-23)** | `Beginner` | +45 XP | [`daily_2026-10-23_q1.md`](solutions/daily/daily_2026-10-23_q1.md) | ✅ Verified |
-| 20 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-10-23)** | `Beginner` | +45 XP | [`daily_2026-10-23_q7.md`](solutions/daily/daily_2026-10-23_q7.md) | ✅ Verified |
-| 21 | `Python` | **Fix the Sublist Chunker** | `Beginner` | +30 XP | [`py_01_chunk_list.md`](solutions/python/py_01_chunk_list.md) | ✅ Verified |
-| 22 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-10-26)** | `Beginner` | +45 XP | [`daily_2026-10-26_q1.md`](solutions/daily/daily_2026-10-26_q1.md) | ✅ Verified |
-| 23 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-10-26)** | `Beginner` | +40 XP | [`daily_2026-10-26_q7.md`](solutions/daily/daily_2026-10-26_q7.md) | ✅ Verified |
-| 24 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-10-27)** | `Beginner` | +45 XP | [`daily_2026-10-27_q1.md`](solutions/daily/daily_2026-10-27_q1.md) | ✅ Verified |
-| 25 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-10-27)** | `Beginner` | +45 XP | [`daily_2026-10-27_q7.md`](solutions/daily/daily_2026-10-27_q7.md) | ✅ Verified |
-| 26 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-10-28)** | `Beginner` | +45 XP | [`daily_2026-10-28_q1.md`](solutions/daily/daily_2026-10-28_q1.md) | ✅ Verified |
-| 27 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-10-28)** | `Beginner` | +40 XP | [`daily_2026-10-28_q7.md`](solutions/daily/daily_2026-10-28_q7.md) | ✅ Verified |
-| 28 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-10-29)** | `Beginner` | +45 XP | [`daily_2026-10-29_q1.md`](solutions/daily/daily_2026-10-29_q1.md) | ✅ Verified |
-| 29 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-10-29)** | `Beginner` | +45 XP | [`daily_2026-10-29_q7.md`](solutions/daily/daily_2026-10-29_q7.md) | ✅ Verified |
-| 30 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-10-30)** | `Beginner` | +45 XP | [`daily_2026-10-30_q1.md`](solutions/daily/daily_2026-10-30_q1.md) | ✅ Verified |
-| 31 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-10-30)** | `Beginner` | +40 XP | [`daily_2026-10-30_q7.md`](solutions/daily/daily_2026-10-30_q7.md) | ✅ Verified |
-| 32 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-11-02)** | `Beginner` | +45 XP | [`daily_2026-11-02_q1.md`](solutions/daily/daily_2026-11-02_q1.md) | ✅ Verified |
-| 33 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-11-02)** | `Beginner` | +45 XP | [`daily_2026-11-02_q7.md`](solutions/daily/daily_2026-11-02_q7.md) | ✅ Verified |
-| 34 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-11-03)** | `Beginner` | +45 XP | [`daily_2026-11-03_q1.md`](solutions/daily/daily_2026-11-03_q1.md) | ✅ Verified |
-| 35 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-11-03)** | `Beginner` | +40 XP | [`daily_2026-11-03_q7.md`](solutions/daily/daily_2026-11-03_q7.md) | ✅ Verified |
-| 36 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-11-04)** | `Beginner` | +45 XP | [`daily_2026-11-04_q1.md`](solutions/daily/daily_2026-11-04_q1.md) | ✅ Verified |
-| 37 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-11-04)** | `Beginner` | +45 XP | [`daily_2026-11-04_q7.md`](solutions/daily/daily_2026-11-04_q7.md) | ✅ Verified |
-| 38 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-11-06)** | `Beginner` | +45 XP | [`daily_2026-11-06_q1.md`](solutions/daily/daily_2026-11-06_q1.md) | ✅ Verified |
-| 39 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-11-06)** | `Beginner` | +45 XP | [`daily_2026-11-06_q7.md`](solutions/daily/daily_2026-11-06_q7.md) | ✅ Verified |
-| 40 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-11-10)** | `Beginner` | +45 XP | [`daily_2026-11-10_q1.md`](solutions/daily/daily_2026-11-10_q1.md) | ✅ Verified |
-| 41 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-11-10)** | `Beginner` | +45 XP | [`daily_2026-11-10_q7.md`](solutions/daily/daily_2026-11-10_q7.md) | ✅ Verified |
-| 42 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-11-11)** | `Beginner` | +45 XP | [`daily_2026-11-11_q1.md`](solutions/daily/daily_2026-11-11_q1.md) | ✅ Verified |
-| 43 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-11-11)** | `Beginner` | +40 XP | [`daily_2026-11-11_q7.md`](solutions/daily/daily_2026-11-11_q7.md) | ✅ Verified |
-| 44 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-11-12)** | `Beginner` | +45 XP | [`daily_2026-11-12_q1.md`](solutions/daily/daily_2026-11-12_q1.md) | ✅ Verified |
-| 45 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-11-12)** | `Beginner` | +45 XP | [`daily_2026-11-12_q7.md`](solutions/daily/daily_2026-11-12_q7.md) | ✅ Verified |
-| 46 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-11-13)** | `Beginner` | +45 XP | [`daily_2026-11-13_q1.md`](solutions/daily/daily_2026-11-13_q1.md) | ✅ Verified |
-| 47 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-11-13)** | `Beginner` | +40 XP | [`daily_2026-11-13_q7.md`](solutions/daily/daily_2026-11-13_q7.md) | ✅ Verified |
-| 48 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-11-16)** | `Beginner` | +45 XP | [`daily_2026-11-16_q1.md`](solutions/daily/daily_2026-11-16_q1.md) | ✅ Verified |
-| 49 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-11-16)** | `Beginner` | +45 XP | [`daily_2026-11-16_q7.md`](solutions/daily/daily_2026-11-16_q7.md) | ✅ Verified |
-| 50 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-11-17)** | `Beginner` | +45 XP | [`daily_2026-11-17_q1.md`](solutions/daily/daily_2026-11-17_q1.md) | ✅ Verified |
-| 51 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-11-17)** | `Beginner` | +40 XP | [`daily_2026-11-17_q7.md`](solutions/daily/daily_2026-11-17_q7.md) | ✅ Verified |
-| 52 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-11-18)** | `Beginner` | +45 XP | [`daily_2026-11-18_q1.md`](solutions/daily/daily_2026-11-18_q1.md) | ✅ Verified |
-| 53 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-11-18)** | `Beginner` | +45 XP | [`daily_2026-11-18_q7.md`](solutions/daily/daily_2026-11-18_q7.md) | ✅ Verified |
-| 54 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-11-18)** | `Beginner` | +45 XP | [`daily_2026-11-18_q1.md`](solutions/daily/daily_2026-11-18_q1.md) | ✅ Verified |
-| 55 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-11-18)** | `Beginner` | +45 XP | [`daily_2026-11-18_q2.md`](solutions/daily/daily_2026-11-18_q2.md) | ✅ Verified |
-| 56 | `🔥 Daily Quests` | **🔥 Quest 3: Squares of a Sorted Array (2026-11-18)** | `Beginner` | +40 XP | [`daily_2026-11-18_q3.md`](solutions/daily/daily_2026-11-18_q3.md) | ✅ Verified |
-| 57 | `🔥 Daily Quests` | **🔥 Quest 4: Longest Common Prefix (2026-11-18)** | `Beginner` | +45 XP | [`daily_2026-11-18_q4.md`](solutions/daily/daily_2026-11-18_q4.md) | ✅ Verified |
-| 58 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-11-18)** | `Beginner` | +40 XP | [`daily_2026-11-18_q5.md`](solutions/daily/daily_2026-11-18_q5.md) | ✅ Verified |
-| 59 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-11-18)** | `Beginner` | +45 XP | [`daily_2026-11-18_q6.md`](solutions/daily/daily_2026-11-18_q6.md) | ✅ Verified |
-| 60 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-11-18)** | `Beginner` | +45 XP | [`daily_2026-11-18_q7.md`](solutions/daily/daily_2026-11-18_q7.md) | ✅ Verified |
-| 61 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-11-18)** | `Intermediate` | +55 XP | [`daily_2026-11-18_q8.md`](solutions/daily/daily_2026-11-18_q8.md) | ✅ Verified |
-| 62 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-11-18)** | `Beginner` | +40 XP | [`daily_2026-11-18_q9.md`](solutions/daily/daily_2026-11-18_q9.md) | ✅ Verified |
-| 63 | `🔥 Daily Quests` | **🔥 Quest 10: Brian Kernighan's Bit Counter (2026-11-18)** | `Intermediate` | +45 XP | [`daily_2026-11-18_q10.md`](solutions/daily/daily_2026-11-18_q10.md) | ✅ Verified |
-| 64 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-11-20)** | `Beginner` | +45 XP | [`daily_2026-11-20_q1.md`](solutions/daily/daily_2026-11-20_q1.md) | ✅ Verified |
-| 65 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-11-20)** | `Beginner` | +45 XP | [`daily_2026-11-20_q2.md`](solutions/daily/daily_2026-11-20_q2.md) | ✅ Verified |
-| 66 | `🔥 Daily Quests` | **🔥 Quest 3: Squares of a Sorted Array (2026-11-20)** | `Beginner` | +40 XP | [`daily_2026-11-20_q3.md`](solutions/daily/daily_2026-11-20_q3.md) | ✅ Verified |
-| 67 | `🔥 Daily Quests` | **🔥 Quest 4: Longest Common Prefix (2026-11-20)** | `Beginner` | +45 XP | [`daily_2026-11-20_q4.md`](solutions/daily/daily_2026-11-20_q4.md) | ✅ Verified |
-| 68 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-11-20)** | `Beginner` | +40 XP | [`daily_2026-11-20_q5.md`](solutions/daily/daily_2026-11-20_q5.md) | ✅ Verified |
-| 69 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-11-20)** | `Beginner` | +45 XP | [`daily_2026-11-20_q6.md`](solutions/daily/daily_2026-11-20_q6.md) | ✅ Verified |
-| 70 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-11-20)** | `Beginner` | +45 XP | [`daily_2026-11-20_q7.md`](solutions/daily/daily_2026-11-20_q7.md) | ✅ Verified |
-| 71 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-11-20)** | `Intermediate` | +55 XP | [`daily_2026-11-20_q8.md`](solutions/daily/daily_2026-11-20_q8.md) | ✅ Verified |
-| 72 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-11-20)** | `Beginner` | +40 XP | [`daily_2026-11-20_q9.md`](solutions/daily/daily_2026-11-20_q9.md) | ✅ Verified |
-| 73 | `🔥 Daily Quests` | **🔥 Quest 10: Brian Kernighan's Bit Counter (2026-11-20)** | `Intermediate` | +45 XP | [`daily_2026-11-20_q10.md`](solutions/daily/daily_2026-11-20_q10.md) | ✅ Verified |
-| 74 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-11-23)** | `Beginner` | +45 XP | [`daily_2026-11-23_q1.md`](solutions/daily/daily_2026-11-23_q1.md) | ✅ Verified |
-| 75 | `🔥 Daily Quests` | **🔥 Quest 2: Reverse String in Place (2026-11-23)** | `Beginner` | +40 XP | [`daily_2026-11-23_q2.md`](solutions/daily/daily_2026-11-23_q2.md) | ✅ Verified |
-| 76 | `🔥 Daily Quests` | **🔥 Quest 3: Container With Most Water (2026-11-23)** | `Intermediate` | +55 XP | [`daily_2026-11-23_q3.md`](solutions/daily/daily_2026-11-23_q3.md) | ✅ Verified |
-| 77 | `🔥 Daily Quests` | **🔥 Quest 4: Roman Numeral to Integer (2026-11-23)** | `Beginner` | +45 XP | [`daily_2026-11-23_q4.md`](solutions/daily/daily_2026-11-23_q4.md) | ✅ Verified |
-| 78 | `🔥 Daily Quests` | **🔥 Quest 5: First Unique Character Index (2026-11-23)** | `Beginner` | +40 XP | [`daily_2026-11-23_q5.md`](solutions/daily/daily_2026-11-23_q5.md) | ✅ Verified |
-| 79 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2026-11-23)** | `Intermediate` | +55 XP | [`daily_2026-11-23_q6.md`](solutions/daily/daily_2026-11-23_q6.md) | ✅ Verified |
-| 80 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-11-23)** | `Beginner` | +40 XP | [`daily_2026-11-23_q7.md`](solutions/daily/daily_2026-11-23_q7.md) | ✅ Verified |
-| 81 | `🔥 Daily Quests` | **🔥 Quest 8: Missing Number in Range [0, n] (2026-11-23)** | `Beginner` | +45 XP | [`daily_2026-11-23_q8.md`](solutions/daily/daily_2026-11-23_q8.md) | ✅ Verified |
-| 82 | `🔥 Daily Quests` | **🔥 Quest 9: Find Peak Element (Binary Search) (2026-11-23)** | `Intermediate` | +50 XP | [`daily_2026-11-23_q9.md`](solutions/daily/daily_2026-11-23_q9.md) | ✅ Verified |
-| 83 | `🔥 Daily Quests` | **🔥 Quest 10: Check Power of Two (2026-11-23)** | `Beginner` | +35 XP | [`daily_2026-11-23_q10.md`](solutions/daily/daily_2026-11-23_q10.md) | ✅ Verified |
-| 84 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-11-24)** | `Beginner` | +45 XP | [`daily_2026-11-24_q1.md`](solutions/daily/daily_2026-11-24_q1.md) | ✅ Verified |
-| 85 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-11-24)** | `Beginner` | +45 XP | [`daily_2026-11-24_q2.md`](solutions/daily/daily_2026-11-24_q2.md) | ✅ Verified |
-| 86 | `🔥 Daily Quests` | **🔥 Quest 3: Squares of a Sorted Array (2026-11-24)** | `Beginner` | +40 XP | [`daily_2026-11-24_q3.md`](solutions/daily/daily_2026-11-24_q3.md) | ✅ Verified |
-| 87 | `🔥 Daily Quests` | **🔥 Quest 4: Longest Common Prefix (2026-11-24)** | `Beginner` | +45 XP | [`daily_2026-11-24_q4.md`](solutions/daily/daily_2026-11-24_q4.md) | ✅ Verified |
-| 88 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-11-24)** | `Beginner` | +40 XP | [`daily_2026-11-24_q5.md`](solutions/daily/daily_2026-11-24_q5.md) | ✅ Verified |
-| 89 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-11-24)** | `Beginner` | +45 XP | [`daily_2026-11-24_q6.md`](solutions/daily/daily_2026-11-24_q6.md) | ✅ Verified |
-| 90 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-11-24)** | `Beginner` | +45 XP | [`daily_2026-11-24_q7.md`](solutions/daily/daily_2026-11-24_q7.md) | ✅ Verified |
-| 91 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-11-24)** | `Intermediate` | +55 XP | [`daily_2026-11-24_q8.md`](solutions/daily/daily_2026-11-24_q8.md) | ✅ Verified |
-| 92 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-11-24)** | `Beginner` | +40 XP | [`daily_2026-11-24_q9.md`](solutions/daily/daily_2026-11-24_q9.md) | ✅ Verified |
-| 93 | `🔥 Daily Quests` | **🔥 Quest 10: Brian Kernighan's Bit Counter (2026-11-24)** | `Intermediate` | +45 XP | [`daily_2026-11-24_q10.md`](solutions/daily/daily_2026-11-24_q10.md) | ✅ Verified |
-| 94 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-11-25)** | `Beginner` | +45 XP | [`daily_2026-11-25_q1.md`](solutions/daily/daily_2026-11-25_q1.md) | ✅ Verified |
-| 95 | `🔥 Daily Quests` | **🔥 Quest 2: Reverse String in Place (2026-11-25)** | `Beginner` | +40 XP | [`daily_2026-11-25_q2.md`](solutions/daily/daily_2026-11-25_q2.md) | ✅ Verified |
-| 96 | `🔥 Daily Quests` | **🔥 Quest 3: Container With Most Water (2026-11-25)** | `Intermediate` | +55 XP | [`daily_2026-11-25_q3.md`](solutions/daily/daily_2026-11-25_q3.md) | ✅ Verified |
-| 97 | `🔥 Daily Quests` | **🔥 Quest 4: Roman Numeral to Integer (2026-11-25)** | `Beginner` | +45 XP | [`daily_2026-11-25_q4.md`](solutions/daily/daily_2026-11-25_q4.md) | ✅ Verified |
-| 98 | `🔥 Daily Quests` | **🔥 Quest 5: First Unique Character Index (2026-11-25)** | `Beginner` | +40 XP | [`daily_2026-11-25_q5.md`](solutions/daily/daily_2026-11-25_q5.md) | ✅ Verified |
-| 99 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2026-11-25)** | `Intermediate` | +55 XP | [`daily_2026-11-25_q6.md`](solutions/daily/daily_2026-11-25_q6.md) | ✅ Verified |
-| 100 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-11-25)** | `Beginner` | +40 XP | [`daily_2026-11-25_q7.md`](solutions/daily/daily_2026-11-25_q7.md) | ✅ Verified |
-| 101 | `🔥 Daily Quests` | **🔥 Quest 8: Missing Number in Range [0, n] (2026-11-25)** | `Beginner` | +45 XP | [`daily_2026-11-25_q8.md`](solutions/daily/daily_2026-11-25_q8.md) | ✅ Verified |
-| 102 | `🔥 Daily Quests` | **🔥 Quest 9: Find Peak Element (Binary Search) (2026-11-25)** | `Intermediate` | +50 XP | [`daily_2026-11-25_q9.md`](solutions/daily/daily_2026-11-25_q9.md) | ✅ Verified |
-| 103 | `🔥 Daily Quests` | **🔥 Quest 10: Check Power of Two (2026-11-25)** | `Beginner` | +35 XP | [`daily_2026-11-25_q10.md`](solutions/daily/daily_2026-11-25_q10.md) | ✅ Verified |
-| 104 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-11-26)** | `Beginner` | +45 XP | [`daily_2026-11-26_q1.md`](solutions/daily/daily_2026-11-26_q1.md) | ✅ Verified |
-| 105 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-11-26)** | `Beginner` | +45 XP | [`daily_2026-11-26_q2.md`](solutions/daily/daily_2026-11-26_q2.md) | ✅ Verified |
-| 106 | `🔥 Daily Quests` | **🔥 Quest 3: Squares of a Sorted Array (2026-11-26)** | `Beginner` | +40 XP | [`daily_2026-11-26_q3.md`](solutions/daily/daily_2026-11-26_q3.md) | ✅ Verified |
-| 107 | `🔥 Daily Quests` | **🔥 Quest 4: Longest Common Prefix (2026-11-26)** | `Beginner` | +45 XP | [`daily_2026-11-26_q4.md`](solutions/daily/daily_2026-11-26_q4.md) | ✅ Verified |
-| 108 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-11-26)** | `Beginner` | +40 XP | [`daily_2026-11-26_q5.md`](solutions/daily/daily_2026-11-26_q5.md) | ✅ Verified |
-| 109 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-11-26)** | `Beginner` | +45 XP | [`daily_2026-11-26_q6.md`](solutions/daily/daily_2026-11-26_q6.md) | ✅ Verified |
-| 110 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-11-26)** | `Beginner` | +45 XP | [`daily_2026-11-26_q7.md`](solutions/daily/daily_2026-11-26_q7.md) | ✅ Verified |
-| 111 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-11-26)** | `Intermediate` | +55 XP | [`daily_2026-11-26_q8.md`](solutions/daily/daily_2026-11-26_q8.md) | ✅ Verified |
-| 112 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-11-26)** | `Beginner` | +40 XP | [`daily_2026-11-26_q9.md`](solutions/daily/daily_2026-11-26_q9.md) | ✅ Verified |
-| 113 | `🔥 Daily Quests` | **🔥 Quest 10: Brian Kernighan's Bit Counter (2026-11-26)** | `Intermediate` | +45 XP | [`daily_2026-11-26_q10.md`](solutions/daily/daily_2026-11-26_q10.md) | ✅ Verified |
-| 114 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-11-27)** | `Beginner` | +45 XP | [`daily_2026-11-27_q1.md`](solutions/daily/daily_2026-11-27_q1.md) | ✅ Verified |
-| 115 | `🔥 Daily Quests` | **🔥 Quest 2: Reverse String in Place (2026-11-27)** | `Beginner` | +40 XP | [`daily_2026-11-27_q2.md`](solutions/daily/daily_2026-11-27_q2.md) | ✅ Verified |
-| 116 | `🔥 Daily Quests` | **🔥 Quest 3: Container With Most Water (2026-11-27)** | `Intermediate` | +55 XP | [`daily_2026-11-27_q3.md`](solutions/daily/daily_2026-11-27_q3.md) | ✅ Verified |
-| 117 | `🔥 Daily Quests` | **🔥 Quest 4: Roman Numeral to Integer (2026-11-27)** | `Beginner` | +45 XP | [`daily_2026-11-27_q4.md`](solutions/daily/daily_2026-11-27_q4.md) | ✅ Verified |
-| 118 | `🔥 Daily Quests` | **🔥 Quest 5: First Unique Character Index (2026-11-27)** | `Beginner` | +40 XP | [`daily_2026-11-27_q5.md`](solutions/daily/daily_2026-11-27_q5.md) | ✅ Verified |
-| 119 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2026-11-27)** | `Intermediate` | +55 XP | [`daily_2026-11-27_q6.md`](solutions/daily/daily_2026-11-27_q6.md) | ✅ Verified |
-| 120 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-11-27)** | `Beginner` | +40 XP | [`daily_2026-11-27_q7.md`](solutions/daily/daily_2026-11-27_q7.md) | ✅ Verified |
-| 121 | `🔥 Daily Quests` | **🔥 Quest 8: Missing Number in Range [0, n] (2026-11-27)** | `Beginner` | +45 XP | [`daily_2026-11-27_q8.md`](solutions/daily/daily_2026-11-27_q8.md) | ✅ Verified |
-| 122 | `🔥 Daily Quests` | **🔥 Quest 9: Find Peak Element (Binary Search) (2026-11-27)** | `Intermediate` | +50 XP | [`daily_2026-11-27_q9.md`](solutions/daily/daily_2026-11-27_q9.md) | ✅ Verified |
-| 123 | `🔥 Daily Quests` | **🔥 Quest 10: Check Power of Two (2026-11-27)** | `Beginner` | +35 XP | [`daily_2026-11-27_q10.md`](solutions/daily/daily_2026-11-27_q10.md) | ✅ Verified |
-| 124 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-11-30)** | `Beginner` | +45 XP | [`daily_2026-11-30_q1.md`](solutions/daily/daily_2026-11-30_q1.md) | ✅ Verified |
-| 125 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-11-30)** | `Beginner` | +45 XP | [`daily_2026-11-30_q2.md`](solutions/daily/daily_2026-11-30_q2.md) | ✅ Verified |
-| 126 | `🔥 Daily Quests` | **🔥 Quest 3: Squares of a Sorted Array (2026-11-30)** | `Beginner` | +40 XP | [`daily_2026-11-30_q3.md`](solutions/daily/daily_2026-11-30_q3.md) | ✅ Verified |
-| 127 | `🔥 Daily Quests` | **🔥 Quest 4: Longest Common Prefix (2026-11-30)** | `Beginner` | +45 XP | [`daily_2026-11-30_q4.md`](solutions/daily/daily_2026-11-30_q4.md) | ✅ Verified |
-| 128 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-11-30)** | `Beginner` | +40 XP | [`daily_2026-11-30_q5.md`](solutions/daily/daily_2026-11-30_q5.md) | ✅ Verified |
-| 129 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-11-30)** | `Beginner` | +45 XP | [`daily_2026-11-30_q6.md`](solutions/daily/daily_2026-11-30_q6.md) | ✅ Verified |
-| 130 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-11-30)** | `Beginner` | +45 XP | [`daily_2026-11-30_q7.md`](solutions/daily/daily_2026-11-30_q7.md) | ✅ Verified |
-| 131 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-11-30)** | `Intermediate` | +55 XP | [`daily_2026-11-30_q8.md`](solutions/daily/daily_2026-11-30_q8.md) | ✅ Verified |
-| 132 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-11-30)** | `Beginner` | +40 XP | [`daily_2026-11-30_q9.md`](solutions/daily/daily_2026-11-30_q9.md) | ✅ Verified |
-| 133 | `🔥 Daily Quests` | **🔥 Quest 10: Brian Kernighan's Bit Counter (2026-11-30)** | `Intermediate` | +45 XP | [`daily_2026-11-30_q10.md`](solutions/daily/daily_2026-11-30_q10.md) | ✅ Verified |
-| 134 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-12-01)** | `Beginner` | +45 XP | [`daily_2026-12-01_q1.md`](solutions/daily/daily_2026-12-01_q1.md) | ✅ Verified |
-| 135 | `🔥 Daily Quests` | **🔥 Quest 2: Reverse String in Place (2026-12-01)** | `Beginner` | +40 XP | [`daily_2026-12-01_q2.md`](solutions/daily/daily_2026-12-01_q2.md) | ✅ Verified |
-| 136 | `🔥 Daily Quests` | **🔥 Quest 3: Container With Most Water (2026-12-01)** | `Intermediate` | +55 XP | [`daily_2026-12-01_q3.md`](solutions/daily/daily_2026-12-01_q3.md) | ✅ Verified |
-| 137 | `🔥 Daily Quests` | **🔥 Quest 4: Roman Numeral to Integer (2026-12-01)** | `Beginner` | +45 XP | [`daily_2026-12-01_q4.md`](solutions/daily/daily_2026-12-01_q4.md) | ✅ Verified |
-| 138 | `🔥 Daily Quests` | **🔥 Quest 5: First Unique Character Index (2026-12-01)** | `Beginner` | +40 XP | [`daily_2026-12-01_q5.md`](solutions/daily/daily_2026-12-01_q5.md) | ✅ Verified |
-| 139 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2026-12-01)** | `Intermediate` | +55 XP | [`daily_2026-12-01_q6.md`](solutions/daily/daily_2026-12-01_q6.md) | ✅ Verified |
-| 140 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-12-01)** | `Beginner` | +40 XP | [`daily_2026-12-01_q7.md`](solutions/daily/daily_2026-12-01_q7.md) | ✅ Verified |
-| 141 | `🔥 Daily Quests` | **🔥 Quest 8: Missing Number in Range [0, n] (2026-12-01)** | `Beginner` | +45 XP | [`daily_2026-12-01_q8.md`](solutions/daily/daily_2026-12-01_q8.md) | ✅ Verified |
-| 142 | `🔥 Daily Quests` | **🔥 Quest 9: Find Peak Element (Binary Search) (2026-12-01)** | `Intermediate` | +50 XP | [`daily_2026-12-01_q9.md`](solutions/daily/daily_2026-12-01_q9.md) | ✅ Verified |
-| 143 | `🔥 Daily Quests` | **🔥 Quest 10: Check Power of Two (2026-12-01)** | `Beginner` | +35 XP | [`daily_2026-12-01_q10.md`](solutions/daily/daily_2026-12-01_q10.md) | ✅ Verified |
-| 144 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-12-02)** | `Beginner` | +45 XP | [`daily_2026-12-02_q1.md`](solutions/daily/daily_2026-12-02_q1.md) | ✅ Verified |
-| 145 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-12-02)** | `Beginner` | +45 XP | [`daily_2026-12-02_q2.md`](solutions/daily/daily_2026-12-02_q2.md) | ✅ Verified |
-| 146 | `🔥 Daily Quests` | **🔥 Quest 3: Squares of a Sorted Array (2026-12-02)** | `Beginner` | +40 XP | [`daily_2026-12-02_q3.md`](solutions/daily/daily_2026-12-02_q3.md) | ✅ Verified |
-| 147 | `🔥 Daily Quests` | **🔥 Quest 4: Longest Common Prefix (2026-12-02)** | `Beginner` | +45 XP | [`daily_2026-12-02_q4.md`](solutions/daily/daily_2026-12-02_q4.md) | ✅ Verified |
-| 148 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-12-02)** | `Beginner` | +40 XP | [`daily_2026-12-02_q5.md`](solutions/daily/daily_2026-12-02_q5.md) | ✅ Verified |
-| 149 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-12-02)** | `Beginner` | +45 XP | [`daily_2026-12-02_q6.md`](solutions/daily/daily_2026-12-02_q6.md) | ✅ Verified |
-| 150 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-12-02)** | `Beginner` | +45 XP | [`daily_2026-12-02_q7.md`](solutions/daily/daily_2026-12-02_q7.md) | ✅ Verified |
-| 151 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-12-02)** | `Intermediate` | +55 XP | [`daily_2026-12-02_q8.md`](solutions/daily/daily_2026-12-02_q8.md) | ✅ Verified |
-| 152 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-12-02)** | `Beginner` | +40 XP | [`daily_2026-12-02_q9.md`](solutions/daily/daily_2026-12-02_q9.md) | ✅ Verified |
-| 153 | `🔥 Daily Quests` | **🔥 Quest 10: Brian Kernighan's Bit Counter (2026-12-02)** | `Intermediate` | +45 XP | [`daily_2026-12-02_q10.md`](solutions/daily/daily_2026-12-02_q10.md) | ✅ Verified |
-| 154 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-12-03)** | `Beginner` | +45 XP | [`daily_2026-12-03_q1.md`](solutions/daily/daily_2026-12-03_q1.md) | ✅ Verified |
-| 155 | `🔥 Daily Quests` | **🔥 Quest 2: Reverse String in Place (2026-12-03)** | `Beginner` | +40 XP | [`daily_2026-12-03_q2.md`](solutions/daily/daily_2026-12-03_q2.md) | ✅ Verified |
-| 156 | `🔥 Daily Quests` | **🔥 Quest 3: Container With Most Water (2026-12-03)** | `Intermediate` | +55 XP | [`daily_2026-12-03_q3.md`](solutions/daily/daily_2026-12-03_q3.md) | ✅ Verified |
-| 157 | `🔥 Daily Quests` | **🔥 Quest 4: Roman Numeral to Integer (2026-12-03)** | `Beginner` | +45 XP | [`daily_2026-12-03_q4.md`](solutions/daily/daily_2026-12-03_q4.md) | ✅ Verified |
-| 158 | `🔥 Daily Quests` | **🔥 Quest 5: First Unique Character Index (2026-12-03)** | `Beginner` | +40 XP | [`daily_2026-12-03_q5.md`](solutions/daily/daily_2026-12-03_q5.md) | ✅ Verified |
-| 159 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2026-12-03)** | `Intermediate` | +55 XP | [`daily_2026-12-03_q6.md`](solutions/daily/daily_2026-12-03_q6.md) | ✅ Verified |
-| 160 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-12-03)** | `Beginner` | +40 XP | [`daily_2026-12-03_q7.md`](solutions/daily/daily_2026-12-03_q7.md) | ✅ Verified |
-| 161 | `🔥 Daily Quests` | **🔥 Quest 8: Missing Number in Range [0, n] (2026-12-03)** | `Beginner` | +45 XP | [`daily_2026-12-03_q8.md`](solutions/daily/daily_2026-12-03_q8.md) | ✅ Verified |
-| 162 | `🔥 Daily Quests` | **🔥 Quest 9: Find Peak Element (Binary Search) (2026-12-03)** | `Intermediate` | +50 XP | [`daily_2026-12-03_q9.md`](solutions/daily/daily_2026-12-03_q9.md) | ✅ Verified |
-| 163 | `🔥 Daily Quests` | **🔥 Quest 10: Check Power of Two (2026-12-03)** | `Beginner` | +35 XP | [`daily_2026-12-03_q10.md`](solutions/daily/daily_2026-12-03_q10.md) | ✅ Verified |
-| 164 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-12-04)** | `Beginner` | +45 XP | [`daily_2026-12-04_q1.md`](solutions/daily/daily_2026-12-04_q1.md) | ✅ Verified |
-| 165 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-12-04)** | `Beginner` | +45 XP | [`daily_2026-12-04_q2.md`](solutions/daily/daily_2026-12-04_q2.md) | ✅ Verified |
-| 166 | `🔥 Daily Quests` | **🔥 Quest 3: Squares of a Sorted Array (2026-12-04)** | `Beginner` | +40 XP | [`daily_2026-12-04_q3.md`](solutions/daily/daily_2026-12-04_q3.md) | ✅ Verified |
-| 167 | `🔥 Daily Quests` | **🔥 Quest 4: Longest Common Prefix (2026-12-04)** | `Beginner` | +45 XP | [`daily_2026-12-04_q4.md`](solutions/daily/daily_2026-12-04_q4.md) | ✅ Verified |
-| 168 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-12-04)** | `Beginner` | +40 XP | [`daily_2026-12-04_q5.md`](solutions/daily/daily_2026-12-04_q5.md) | ✅ Verified |
-| 169 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-12-04)** | `Beginner` | +45 XP | [`daily_2026-12-04_q6.md`](solutions/daily/daily_2026-12-04_q6.md) | ✅ Verified |
-| 170 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-12-04)** | `Beginner` | +45 XP | [`daily_2026-12-04_q7.md`](solutions/daily/daily_2026-12-04_q7.md) | ✅ Verified |
-| 171 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-12-04)** | `Intermediate` | +55 XP | [`daily_2026-12-04_q8.md`](solutions/daily/daily_2026-12-04_q8.md) | ✅ Verified |
-| 172 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-12-04)** | `Beginner` | +40 XP | [`daily_2026-12-04_q9.md`](solutions/daily/daily_2026-12-04_q9.md) | ✅ Verified |
-| 173 | `🔥 Daily Quests` | **🔥 Quest 10: Brian Kernighan's Bit Counter (2026-12-04)** | `Intermediate` | +45 XP | [`daily_2026-12-04_q10.md`](solutions/daily/daily_2026-12-04_q10.md) | ✅ Verified |
-| 174 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-12-05)** | `Beginner` | +45 XP | [`daily_2026-12-05_q1.md`](solutions/daily/daily_2026-12-05_q1.md) | ✅ Verified |
-| 175 | `🔥 Daily Quests` | **🔥 Quest 2: Reverse String in Place (2026-12-05)** | `Beginner` | +40 XP | [`daily_2026-12-05_q2.md`](solutions/daily/daily_2026-12-05_q2.md) | ✅ Verified |
-| 176 | `🔥 Daily Quests` | **🔥 Quest 3: Container With Most Water (2026-12-05)** | `Intermediate` | +55 XP | [`daily_2026-12-05_q3.md`](solutions/daily/daily_2026-12-05_q3.md) | ✅ Verified |
-| 177 | `🔥 Daily Quests` | **🔥 Quest 4: Roman Numeral to Integer (2026-12-05)** | `Beginner` | +45 XP | [`daily_2026-12-05_q4.md`](solutions/daily/daily_2026-12-05_q4.md) | ✅ Verified |
-| 178 | `🔥 Daily Quests` | **🔥 Quest 5: First Unique Character Index (2026-12-05)** | `Beginner` | +40 XP | [`daily_2026-12-05_q5.md`](solutions/daily/daily_2026-12-05_q5.md) | ✅ Verified |
-| 179 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2026-12-05)** | `Intermediate` | +55 XP | [`daily_2026-12-05_q6.md`](solutions/daily/daily_2026-12-05_q6.md) | ✅ Verified |
-| 180 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-12-05)** | `Beginner` | +40 XP | [`daily_2026-12-05_q7.md`](solutions/daily/daily_2026-12-05_q7.md) | ✅ Verified |
-| 181 | `🔥 Daily Quests` | **🔥 Quest 8: Missing Number in Range [0, n] (2026-12-05)** | `Beginner` | +45 XP | [`daily_2026-12-05_q8.md`](solutions/daily/daily_2026-12-05_q8.md) | ✅ Verified |
-| 182 | `🔥 Daily Quests` | **🔥 Quest 9: Find Peak Element (Binary Search) (2026-12-05)** | `Intermediate` | +50 XP | [`daily_2026-12-05_q9.md`](solutions/daily/daily_2026-12-05_q9.md) | ✅ Verified |
-| 183 | `🔥 Daily Quests` | **🔥 Quest 10: Check Power of Two (2026-12-05)** | `Beginner` | +35 XP | [`daily_2026-12-05_q10.md`](solutions/daily/daily_2026-12-05_q10.md) | ✅ Verified |
-| 184 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-12-07)** | `Beginner` | +45 XP | [`daily_2026-12-07_q1.md`](solutions/daily/daily_2026-12-07_q1.md) | ✅ Verified |
-| 185 | `🔥 Daily Quests` | **🔥 Quest 2: Reverse String in Place (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q2.md`](solutions/daily/daily_2026-12-07_q2.md) | ✅ Verified |
-| 186 | `🔥 Daily Quests` | **🔥 Quest 3: Container With Most Water (2026-12-07)** | `Intermediate` | +55 XP | [`daily_2026-12-07_q3.md`](solutions/daily/daily_2026-12-07_q3.md) | ✅ Verified |
-| 187 | `🔥 Daily Quests` | **🔥 Quest 4: Roman Numeral to Integer (2026-12-07)** | `Beginner` | +45 XP | [`daily_2026-12-07_q4.md`](solutions/daily/daily_2026-12-07_q4.md) | ✅ Verified |
-| 188 | `🔥 Daily Quests` | **🔥 Quest 5: First Unique Character Index (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q5.md`](solutions/daily/daily_2026-12-07_q5.md) | ✅ Verified |
-| 189 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2026-12-07)** | `Intermediate` | +55 XP | [`daily_2026-12-07_q6.md`](solutions/daily/daily_2026-12-07_q6.md) | ✅ Verified |
-| 190 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q7.md`](solutions/daily/daily_2026-12-07_q7.md) | ✅ Verified |
-| 191 | `🔥 Daily Quests` | **🔥 Quest 8: Missing Number in Range [0, n] (2026-12-07)** | `Beginner` | +45 XP | [`daily_2026-12-07_q8.md`](solutions/daily/daily_2026-12-07_q8.md) | ✅ Verified |
-| 192 | `🔥 Daily Quests` | **🔥 Quest 9: Find Peak Element (Binary Search) (2026-12-07)** | `Intermediate` | +50 XP | [`daily_2026-12-07_q9.md`](solutions/daily/daily_2026-12-07_q9.md) | ✅ Verified |
-| 193 | `🔥 Daily Quests` | **🔥 Quest 10: Check Power of Two (2026-12-07)** | `Beginner` | +35 XP | [`daily_2026-12-07_q10.md`](solutions/daily/daily_2026-12-07_q10.md) | ✅ Verified |
-| 194 | `🔥 Daily Quests` | **🔥 Quest 11: Product of Array Except Self (2026-12-07)** | `Intermediate` | +55 XP | [`daily_2026-12-07_q11.md`](solutions/daily/daily_2026-12-07_q11.md) | ✅ Verified |
-| 195 | `🔥 Daily Quests` | **🔥 Quest 12: Best Time to Buy and Sell Stock (2026-12-07)** | `Beginner` | +50 XP | [`daily_2026-12-07_q12.md`](solutions/daily/daily_2026-12-07_q12.md) | ✅ Verified |
-| 196 | `🔥 Daily Quests` | **🔥 Quest 13: Find Pivot Index (Prefix Sums) (2026-12-07)** | `Intermediate` | +45 XP | [`daily_2026-12-07_q13.md`](solutions/daily/daily_2026-12-07_q13.md) | ✅ Verified |
-| 197 | `🔥 Daily Quests` | **🔥 Quest 14: Merge Overlapping Intervals (2026-12-07)** | `Intermediate` | +55 XP | [`daily_2026-12-07_q14.md`](solutions/daily/daily_2026-12-07_q14.md) | ✅ Verified |
-| 198 | `🔥 Daily Quests` | **🔥 Quest 15: Simulate LRU Cache Accesses (2026-12-07)** | `Intermediate` | +55 XP | [`daily_2026-12-07_q15.md`](solutions/daily/daily_2026-12-07_q15.md) | ✅ Verified |
-| 199 | `🔥 Daily Quests` | **🔥 Quest 16: Safe List Element Removal (2026-12-07)** | `Beginner` | +35 XP | [`daily_2026-12-07_q16.md`](solutions/daily/daily_2026-12-07_q16.md) | ✅ Verified |
-| 200 | `🔥 Daily Quests` | **🔥 Quest 17: Word Frequency Counter (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q17.md`](solutions/daily/daily_2026-12-07_q17.md) | ✅ Verified |
-| 201 | `🔥 Daily Quests` | **🔥 Quest 18: Safe Nested Dictionary Lookup (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q18.md`](solutions/daily/daily_2026-12-07_q18.md) | ✅ Verified |
-| 202 | `🔥 Daily Quests` | **🔥 Quest 19: Merge Dictionaries with Value Summing (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q19.md`](solutions/daily/daily_2026-12-07_q19.md) | ✅ Verified |
-| 203 | `🔥 Daily Quests` | **🔥 Quest 20: Run-Length String Encoding (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q20.md`](solutions/daily/daily_2026-12-07_q20.md) | ✅ Verified |
-| 204 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Hex Color Codes (Regex) (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q21.md`](solutions/daily/daily_2026-12-07_q21.md) | ✅ Verified |
-| 205 | `🔥 Daily Quests` | **🔥 Quest 22: Extract Hashtags from Text (Regex) (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q22.md`](solutions/daily/daily_2026-12-07_q22.md) | ✅ Verified |
-| 206 | `🔥 Daily Quests` | **🔥 Quest 23: Extract Email Addresses (Regex) (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q23.md`](solutions/daily/daily_2026-12-07_q23.md) | ✅ Verified |
-| 207 | `🔥 Daily Quests` | **🔥 Quest 24: Validate Semantic Versions (Regex) (2026-12-07)** | `Intermediate` | +45 XP | [`daily_2026-12-07_q24.md`](solutions/daily/daily_2026-12-07_q24.md) | ✅ Verified |
-| 208 | `🔥 Daily Quests` | **🔥 Quest 25: Validate US Phone Numbers (Regex) (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q25.md`](solutions/daily/daily_2026-12-07_q25.md) | ✅ Verified |
-| 209 | `🔥 Daily Quests` | **🔥 Quest 26: Products with High Stock (SQL) (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q26.md`](solutions/daily/daily_2026-12-07_q26.md) | ✅ Verified |
-| 210 | `🔥 Daily Quests` | **🔥 Quest 27: Count Orders by Status (SQL) (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q27.md`](solutions/daily/daily_2026-12-07_q27.md) | ✅ Verified |
-| 211 | `🔥 Daily Quests` | **🔥 Quest 28: Customers Who Never Order (SQL) (2026-12-07)** | `Beginner` | +45 XP | [`daily_2026-12-07_q28.md`](solutions/daily/daily_2026-12-07_q28.md) | ✅ Verified |
-| 212 | `🔥 Daily Quests` | **🔥 Quest 29: Top 3 Student Scores (SQL) (2026-12-07)** | `Beginner` | +45 XP | [`daily_2026-12-07_q29.md`](solutions/daily/daily_2026-12-07_q29.md) | ✅ Verified |
-| 213 | `🔥 Daily Quests` | **🔥 Quest 30: Deduplicate List Preserving Order (2026-12-07)** | `Beginner` | +40 XP | [`daily_2026-12-07_q30.md`](solutions/daily/daily_2026-12-07_q30.md) | ✅ Verified |
-| 214 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-12-08)** | `Beginner` | +45 XP | [`daily_2026-12-08_q1.md`](solutions/daily/daily_2026-12-08_q1.md) | ✅ Verified |
-| 215 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-12-08)** | `Beginner` | +45 XP | [`daily_2026-12-08_q2.md`](solutions/daily/daily_2026-12-08_q2.md) | ✅ Verified |
-| 216 | `🔥 Daily Quests` | **🔥 Quest 3: Squares of a Sorted Array (2026-12-08)** | `Beginner` | +40 XP | [`daily_2026-12-08_q3.md`](solutions/daily/daily_2026-12-08_q3.md) | ✅ Verified |
-| 217 | `🔥 Daily Quests` | **🔥 Quest 4: Longest Common Prefix (2026-12-08)** | `Beginner` | +45 XP | [`daily_2026-12-08_q4.md`](solutions/daily/daily_2026-12-08_q4.md) | ✅ Verified |
-| 218 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-12-08)** | `Beginner` | +40 XP | [`daily_2026-12-08_q5.md`](solutions/daily/daily_2026-12-08_q5.md) | ✅ Verified |
-| 219 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-12-08)** | `Beginner` | +45 XP | [`daily_2026-12-08_q6.md`](solutions/daily/daily_2026-12-08_q6.md) | ✅ Verified |
-| 220 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-12-08)** | `Beginner` | +45 XP | [`daily_2026-12-08_q7.md`](solutions/daily/daily_2026-12-08_q7.md) | ✅ Verified |
-| 221 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-12-08)** | `Intermediate` | +55 XP | [`daily_2026-12-08_q8.md`](solutions/daily/daily_2026-12-08_q8.md) | ✅ Verified |
-| 222 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-12-08)** | `Beginner` | +40 XP | [`daily_2026-12-08_q9.md`](solutions/daily/daily_2026-12-08_q9.md) | ✅ Verified |
-| 223 | `🔥 Daily Quests` | **🔥 Quest 10: Brian Kernighan's Bit Counter (2026-12-08)** | `Intermediate` | +45 XP | [`daily_2026-12-08_q10.md`](solutions/daily/daily_2026-12-08_q10.md) | ✅ Verified |
-| 224 | `🔥 Daily Quests` | **🔥 Quest 11: Maximum Subarray (Kadane's Algorithm) (2026-12-08)** | `Intermediate` | +55 XP | [`daily_2026-12-08_q11.md`](solutions/daily/daily_2026-12-08_q11.md) | ✅ Verified |
-| 225 | `🔥 Daily Quests` | **🔥 Quest 12: Climbing Stairs (Dynamic Programming) (2026-12-08)** | `Beginner` | +50 XP | [`daily_2026-12-08_q12.md`](solutions/daily/daily_2026-12-08_q12.md) | ✅ Verified |
-| 226 | `🔥 Daily Quests` | **🔥 Quest 13: Majority Element (Boyer-Moore Voting) (2026-12-08)** | `Intermediate` | +55 XP | [`daily_2026-12-08_q13.md`](solutions/daily/daily_2026-12-08_q13.md) | ✅ Verified |
-| 227 | `🔥 Daily Quests` | **🔥 Quest 14: Valid Matching Parentheses (2026-12-08)** | `Intermediate` | +50 XP | [`daily_2026-12-08_q14.md`](solutions/daily/daily_2026-12-08_q14.md) | ✅ Verified |
-| 228 | `🔥 Daily Quests` | **🔥 Quest 15: Top K Frequent Elements (2026-12-08)** | `Intermediate` | +55 XP | [`daily_2026-12-08_q15.md`](solutions/daily/daily_2026-12-08_q15.md) | ✅ Verified |
-| 229 | `🔥 Daily Quests` | **🔥 Quest 16: Safe Default Arguments Trap (2026-12-08)** | `Beginner` | +40 XP | [`daily_2026-12-08_q16.md`](solutions/daily/daily_2026-12-08_q16.md) | ✅ Verified |
-| 230 | `🔥 Daily Quests` | **🔥 Quest 17: Fix the Sublist Chunker (2026-12-08)** | `Beginner` | +40 XP | [`daily_2026-12-08_q17.md`](solutions/daily/daily_2026-12-08_q17.md) | ✅ Verified |
-| 231 | `🔥 Daily Quests` | **🔥 Quest 18: Deep Flatten Arbitrary Nesting (2026-12-08)** | `Intermediate` | +50 XP | [`daily_2026-12-08_q18.md`](solutions/daily/daily_2026-12-08_q18.md) | ✅ Verified |
-| 232 | `🔥 Daily Quests` | **🔥 Quest 19: Invert Dictionary Keys and Values (2026-12-08)** | `Beginner` | +35 XP | [`daily_2026-12-08_q19.md`](solutions/daily/daily_2026-12-08_q19.md) | ✅ Verified |
-| 233 | `🔥 Daily Quests` | **🔥 Quest 20: Transpose 2D Matrix (2026-12-08)** | `Beginner` | +40 XP | [`daily_2026-12-08_q20.md`](solutions/daily/daily_2026-12-08_q20.md) | ✅ Verified |
-| 234 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Domain Names (Regex) (2026-12-08)** | `Beginner` | +40 XP | [`daily_2026-12-08_q21.md`](solutions/daily/daily_2026-12-08_q21.md) | ✅ Verified |
-| 235 | `🔥 Daily Quests` | **🔥 Quest 22: Extract Markdown Image URLs (Regex) (2026-12-08)** | `Beginner` | +40 XP | [`daily_2026-12-08_q22.md`](solutions/daily/daily_2026-12-08_q22.md) | ✅ Verified |
-| 236 | `🔥 Daily Quests` | **🔥 Quest 23: Extract ISO Dates (Regex) (2026-12-08)** | `Beginner` | +40 XP | [`daily_2026-12-08_q23.md`](solutions/daily/daily_2026-12-08_q23.md) | ✅ Verified |
-| 237 | `🔥 Daily Quests` | **🔥 Quest 24: Validate IPv4 Addresses (Regex) (2026-12-08)** | `Intermediate` | +45 XP | [`daily_2026-12-08_q24.md`](solutions/daily/daily_2026-12-08_q24.md) | ✅ Verified |
-| 238 | `🔥 Daily Quests` | **🔥 Quest 25: Extract Markdown Links (Regex) (2026-12-08)** | `Beginner` | +40 XP | [`daily_2026-12-08_q25.md`](solutions/daily/daily_2026-12-08_q25.md) | ✅ Verified |
-| 239 | `🔥 Daily Quests` | **🔥 Quest 26: Find Duplicate Emails (SQL) (2026-12-08)** | `Beginner` | +45 XP | [`daily_2026-12-08_q26.md`](solutions/daily/daily_2026-12-08_q26.md) | ✅ Verified |
-| 240 | `🔥 Daily Quests` | **🔥 Quest 27: High-Value Top Spenders (SQL) (2026-12-08)** | `Intermediate` | +45 XP | [`daily_2026-12-08_q27.md`](solutions/daily/daily_2026-12-08_q27.md) | ✅ Verified |
-| 241 | `🔥 Daily Quests` | **🔥 Quest 28: Second Highest Salary (SQL) (2026-12-08)** | `Intermediate` | +50 XP | [`daily_2026-12-08_q28.md`](solutions/daily/daily_2026-12-08_q28.md) | ✅ Verified |
-| 242 | `🔥 Daily Quests` | **🔥 Quest 29: Average Salary by Department (SQL) (2026-12-08)** | `Intermediate` | +50 XP | [`daily_2026-12-08_q29.md`](solutions/daily/daily_2026-12-08_q29.md) | ✅ Verified |
-| 243 | `🔥 Daily Quests` | **🔥 Quest 30: Unix Permissions Translator (2026-12-08)** | `Beginner` | +40 XP | [`daily_2026-12-08_q30.md`](solutions/daily/daily_2026-12-08_q30.md) | ✅ Verified |
-| 244 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-12-09)** | `Beginner` | +45 XP | [`daily_2026-12-09_q1.md`](solutions/daily/daily_2026-12-09_q1.md) | ✅ Verified |
-| 245 | `🔥 Daily Quests` | **🔥 Quest 2: Reverse String in Place (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q2.md`](solutions/daily/daily_2026-12-09_q2.md) | ✅ Verified |
-| 246 | `🔥 Daily Quests` | **🔥 Quest 3: Container With Most Water (2026-12-09)** | `Intermediate` | +55 XP | [`daily_2026-12-09_q3.md`](solutions/daily/daily_2026-12-09_q3.md) | ✅ Verified |
-| 247 | `🔥 Daily Quests` | **🔥 Quest 4: Roman Numeral to Integer (2026-12-09)** | `Beginner` | +45 XP | [`daily_2026-12-09_q4.md`](solutions/daily/daily_2026-12-09_q4.md) | ✅ Verified |
-| 248 | `🔥 Daily Quests` | **🔥 Quest 5: First Unique Character Index (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q5.md`](solutions/daily/daily_2026-12-09_q5.md) | ✅ Verified |
-| 249 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2026-12-09)** | `Intermediate` | +55 XP | [`daily_2026-12-09_q6.md`](solutions/daily/daily_2026-12-09_q6.md) | ✅ Verified |
-| 250 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q7.md`](solutions/daily/daily_2026-12-09_q7.md) | ✅ Verified |
-| 251 | `🔥 Daily Quests` | **🔥 Quest 8: Missing Number in Range [0, n] (2026-12-09)** | `Beginner` | +45 XP | [`daily_2026-12-09_q8.md`](solutions/daily/daily_2026-12-09_q8.md) | ✅ Verified |
-| 252 | `🔥 Daily Quests` | **🔥 Quest 9: Find Peak Element (Binary Search) (2026-12-09)** | `Intermediate` | +50 XP | [`daily_2026-12-09_q9.md`](solutions/daily/daily_2026-12-09_q9.md) | ✅ Verified |
-| 253 | `🔥 Daily Quests` | **🔥 Quest 10: Check Power of Two (2026-12-09)** | `Beginner` | +35 XP | [`daily_2026-12-09_q10.md`](solutions/daily/daily_2026-12-09_q10.md) | ✅ Verified |
-| 254 | `🔥 Daily Quests` | **🔥 Quest 11: Product of Array Except Self (2026-12-09)** | `Intermediate` | +55 XP | [`daily_2026-12-09_q11.md`](solutions/daily/daily_2026-12-09_q11.md) | ✅ Verified |
-| 255 | `🔥 Daily Quests` | **🔥 Quest 12: Best Time to Buy and Sell Stock (2026-12-09)** | `Beginner` | +50 XP | [`daily_2026-12-09_q12.md`](solutions/daily/daily_2026-12-09_q12.md) | ✅ Verified |
-| 256 | `🔥 Daily Quests` | **🔥 Quest 13: Find Pivot Index (Prefix Sums) (2026-12-09)** | `Intermediate` | +45 XP | [`daily_2026-12-09_q13.md`](solutions/daily/daily_2026-12-09_q13.md) | ✅ Verified |
-| 257 | `🔥 Daily Quests` | **🔥 Quest 14: Merge Overlapping Intervals (2026-12-09)** | `Intermediate` | +55 XP | [`daily_2026-12-09_q14.md`](solutions/daily/daily_2026-12-09_q14.md) | ✅ Verified |
-| 258 | `🔥 Daily Quests` | **🔥 Quest 15: Simulate LRU Cache Accesses (2026-12-09)** | `Intermediate` | +55 XP | [`daily_2026-12-09_q15.md`](solutions/daily/daily_2026-12-09_q15.md) | ✅ Verified |
-| 259 | `🔥 Daily Quests` | **🔥 Quest 16: Safe List Element Removal (2026-12-09)** | `Beginner` | +35 XP | [`daily_2026-12-09_q16.md`](solutions/daily/daily_2026-12-09_q16.md) | ✅ Verified |
-| 260 | `🔥 Daily Quests` | **🔥 Quest 17: Word Frequency Counter (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q17.md`](solutions/daily/daily_2026-12-09_q17.md) | ✅ Verified |
-| 261 | `🔥 Daily Quests` | **🔥 Quest 18: Safe Nested Dictionary Lookup (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q18.md`](solutions/daily/daily_2026-12-09_q18.md) | ✅ Verified |
-| 262 | `🔥 Daily Quests` | **🔥 Quest 19: Merge Dictionaries with Value Summing (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q19.md`](solutions/daily/daily_2026-12-09_q19.md) | ✅ Verified |
-| 263 | `🔥 Daily Quests` | **🔥 Quest 20: Run-Length String Encoding (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q20.md`](solutions/daily/daily_2026-12-09_q20.md) | ✅ Verified |
-| 264 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Hex Color Codes (Regex) (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q21.md`](solutions/daily/daily_2026-12-09_q21.md) | ✅ Verified |
-| 265 | `🔥 Daily Quests` | **🔥 Quest 22: Extract Hashtags from Text (Regex) (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q22.md`](solutions/daily/daily_2026-12-09_q22.md) | ✅ Verified |
-| 266 | `🔥 Daily Quests` | **🔥 Quest 23: Extract Email Addresses (Regex) (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q23.md`](solutions/daily/daily_2026-12-09_q23.md) | ✅ Verified |
-| 267 | `🔥 Daily Quests` | **🔥 Quest 24: Validate Semantic Versions (Regex) (2026-12-09)** | `Intermediate` | +45 XP | [`daily_2026-12-09_q24.md`](solutions/daily/daily_2026-12-09_q24.md) | ✅ Verified |
-| 268 | `🔥 Daily Quests` | **🔥 Quest 25: Validate US Phone Numbers (Regex) (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q25.md`](solutions/daily/daily_2026-12-09_q25.md) | ✅ Verified |
-| 269 | `🔥 Daily Quests` | **🔥 Quest 26: Products with High Stock (SQL) (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q26.md`](solutions/daily/daily_2026-12-09_q26.md) | ✅ Verified |
-| 270 | `🔥 Daily Quests` | **🔥 Quest 27: Count Orders by Status (SQL) (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q27.md`](solutions/daily/daily_2026-12-09_q27.md) | ✅ Verified |
-| 271 | `🔥 Daily Quests` | **🔥 Quest 28: Customers Who Never Order (SQL) (2026-12-09)** | `Beginner` | +45 XP | [`daily_2026-12-09_q28.md`](solutions/daily/daily_2026-12-09_q28.md) | ✅ Verified |
-| 272 | `🔥 Daily Quests` | **🔥 Quest 29: Top 3 Student Scores (SQL) (2026-12-09)** | `Beginner` | +45 XP | [`daily_2026-12-09_q29.md`](solutions/daily/daily_2026-12-09_q29.md) | ✅ Verified |
-| 273 | `🔥 Daily Quests` | **🔥 Quest 30: Deduplicate List Preserving Order (2026-12-09)** | `Beginner` | +40 XP | [`daily_2026-12-09_q30.md`](solutions/daily/daily_2026-12-09_q30.md) | ✅ Verified |
-| 274 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-12-11)** | `Beginner` | +45 XP | [`daily_2026-12-11_q1.md`](solutions/daily/daily_2026-12-11_q1.md) | ✅ Verified |
-| 275 | `🔥 Daily Quests` | **🔥 Quest 2: Reverse String in Place (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q2.md`](solutions/daily/daily_2026-12-11_q2.md) | ✅ Verified |
-| 276 | `🔥 Daily Quests` | **🔥 Quest 3: Container With Most Water (2026-12-11)** | `Intermediate` | +55 XP | [`daily_2026-12-11_q3.md`](solutions/daily/daily_2026-12-11_q3.md) | ✅ Verified |
-| 277 | `🔥 Daily Quests` | **🔥 Quest 4: Roman Numeral to Integer (2026-12-11)** | `Beginner` | +45 XP | [`daily_2026-12-11_q4.md`](solutions/daily/daily_2026-12-11_q4.md) | ✅ Verified |
-| 278 | `🔥 Daily Quests` | **🔥 Quest 5: First Unique Character Index (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q5.md`](solutions/daily/daily_2026-12-11_q5.md) | ✅ Verified |
-| 279 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2026-12-11)** | `Intermediate` | +55 XP | [`daily_2026-12-11_q6.md`](solutions/daily/daily_2026-12-11_q6.md) | ✅ Verified |
-| 280 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q7.md`](solutions/daily/daily_2026-12-11_q7.md) | ✅ Verified |
-| 281 | `🔥 Daily Quests` | **🔥 Quest 8: Missing Number in Range [0, n] (2026-12-11)** | `Beginner` | +45 XP | [`daily_2026-12-11_q8.md`](solutions/daily/daily_2026-12-11_q8.md) | ✅ Verified |
-| 282 | `🔥 Daily Quests` | **🔥 Quest 9: Find Peak Element (Binary Search) (2026-12-11)** | `Intermediate` | +50 XP | [`daily_2026-12-11_q9.md`](solutions/daily/daily_2026-12-11_q9.md) | ✅ Verified |
-| 283 | `🔥 Daily Quests` | **🔥 Quest 10: Check Power of Two (2026-12-11)** | `Beginner` | +35 XP | [`daily_2026-12-11_q10.md`](solutions/daily/daily_2026-12-11_q10.md) | ✅ Verified |
-| 284 | `🔥 Daily Quests` | **🔥 Quest 11: Product of Array Except Self (2026-12-11)** | `Intermediate` | +55 XP | [`daily_2026-12-11_q11.md`](solutions/daily/daily_2026-12-11_q11.md) | ✅ Verified |
-| 285 | `🔥 Daily Quests` | **🔥 Quest 12: Best Time to Buy and Sell Stock (2026-12-11)** | `Beginner` | +50 XP | [`daily_2026-12-11_q12.md`](solutions/daily/daily_2026-12-11_q12.md) | ✅ Verified |
-| 286 | `🔥 Daily Quests` | **🔥 Quest 13: Find Pivot Index (Prefix Sums) (2026-12-11)** | `Intermediate` | +45 XP | [`daily_2026-12-11_q13.md`](solutions/daily/daily_2026-12-11_q13.md) | ✅ Verified |
-| 287 | `🔥 Daily Quests` | **🔥 Quest 14: Merge Overlapping Intervals (2026-12-11)** | `Intermediate` | +55 XP | [`daily_2026-12-11_q14.md`](solutions/daily/daily_2026-12-11_q14.md) | ✅ Verified |
-| 288 | `🔥 Daily Quests` | **🔥 Quest 15: Simulate LRU Cache Accesses (2026-12-11)** | `Intermediate` | +55 XP | [`daily_2026-12-11_q15.md`](solutions/daily/daily_2026-12-11_q15.md) | ✅ Verified |
-| 289 | `🔥 Daily Quests` | **🔥 Quest 16: Safe List Element Removal (2026-12-11)** | `Beginner` | +35 XP | [`daily_2026-12-11_q16.md`](solutions/daily/daily_2026-12-11_q16.md) | ✅ Verified |
-| 290 | `🔥 Daily Quests` | **🔥 Quest 17: Word Frequency Counter (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q17.md`](solutions/daily/daily_2026-12-11_q17.md) | ✅ Verified |
-| 291 | `🔥 Daily Quests` | **🔥 Quest 18: Safe Nested Dictionary Lookup (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q18.md`](solutions/daily/daily_2026-12-11_q18.md) | ✅ Verified |
-| 292 | `🔥 Daily Quests` | **🔥 Quest 19: Merge Dictionaries with Value Summing (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q19.md`](solutions/daily/daily_2026-12-11_q19.md) | ✅ Verified |
-| 293 | `🔥 Daily Quests` | **🔥 Quest 20: Run-Length String Encoding (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q20.md`](solutions/daily/daily_2026-12-11_q20.md) | ✅ Verified |
-| 294 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Hex Color Codes (Regex) (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q21.md`](solutions/daily/daily_2026-12-11_q21.md) | ✅ Verified |
-| 295 | `🔥 Daily Quests` | **🔥 Quest 22: Extract Hashtags from Text (Regex) (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q22.md`](solutions/daily/daily_2026-12-11_q22.md) | ✅ Verified |
-| 296 | `🔥 Daily Quests` | **🔥 Quest 23: Extract Email Addresses (Regex) (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q23.md`](solutions/daily/daily_2026-12-11_q23.md) | ✅ Verified |
-| 297 | `🔥 Daily Quests` | **🔥 Quest 24: Validate Semantic Versions (Regex) (2026-12-11)** | `Intermediate` | +45 XP | [`daily_2026-12-11_q24.md`](solutions/daily/daily_2026-12-11_q24.md) | ✅ Verified |
-| 298 | `🔥 Daily Quests` | **🔥 Quest 25: Validate US Phone Numbers (Regex) (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q25.md`](solutions/daily/daily_2026-12-11_q25.md) | ✅ Verified |
-| 299 | `🔥 Daily Quests` | **🔥 Quest 26: Products with High Stock (SQL) (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q26.md`](solutions/daily/daily_2026-12-11_q26.md) | ✅ Verified |
-| 300 | `🔥 Daily Quests` | **🔥 Quest 27: Count Orders by Status (SQL) (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q27.md`](solutions/daily/daily_2026-12-11_q27.md) | ✅ Verified |
-| 301 | `🔥 Daily Quests` | **🔥 Quest 28: Customers Who Never Order (SQL) (2026-12-11)** | `Beginner` | +45 XP | [`daily_2026-12-11_q28.md`](solutions/daily/daily_2026-12-11_q28.md) | ✅ Verified |
-| 302 | `🔥 Daily Quests` | **🔥 Quest 29: Top 3 Student Scores (SQL) (2026-12-11)** | `Beginner` | +45 XP | [`daily_2026-12-11_q29.md`](solutions/daily/daily_2026-12-11_q29.md) | ✅ Verified |
-| 303 | `🔥 Daily Quests` | **🔥 Quest 30: Deduplicate List Preserving Order (2026-12-11)** | `Beginner` | +40 XP | [`daily_2026-12-11_q30.md`](solutions/daily/daily_2026-12-11_q30.md) | ✅ Verified |
+| 1 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q1.md`](solutions/daily/daily_2026-12-06_q1.md) | ✅ Verified |
+| 2 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q2.md`](solutions/daily/daily_2026-12-06_q2.md) | ✅ Verified |
+| 3 | `🔥 Daily Quests` | **🔥 Quest 3: Squares of a Sorted Array (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q3.md`](solutions/daily/daily_2026-12-06_q3.md) | ✅ Verified |
+| 4 | `🔥 Daily Quests` | **🔥 Quest 4: Longest Common Prefix (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q4.md`](solutions/daily/daily_2026-12-06_q4.md) | ✅ Verified |
+| 5 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q5.md`](solutions/daily/daily_2026-12-06_q5.md) | ✅ Verified |
+| 6 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q6.md`](solutions/daily/daily_2026-12-06_q6.md) | ✅ Verified |
+| 7 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q7.md`](solutions/daily/daily_2026-12-06_q7.md) | ✅ Verified |
+| 8 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-12-06)** | `Intermediate` | +55 XP | [`daily_2026-12-06_q8.md`](solutions/daily/daily_2026-12-06_q8.md) | ✅ Verified |
+| 9 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q9.md`](solutions/daily/daily_2026-12-06_q9.md) | ✅ Verified |
+| 10 | `🔥 Daily Quests` | **🔥 Quest 10: Brian Kernighan's Bit Counter (2026-12-06)** | `Intermediate` | +45 XP | [`daily_2026-12-06_q10.md`](solutions/daily/daily_2026-12-06_q10.md) | ✅ Verified |
+| 11 | `🔥 Daily Quests` | **🔥 Quest 11: Maximum Subarray (Kadane's Algorithm) (2026-12-06)** | `Intermediate` | +55 XP | [`daily_2026-12-06_q11.md`](solutions/daily/daily_2026-12-06_q11.md) | ✅ Verified |
+| 12 | `🔥 Daily Quests` | **🔥 Quest 12: Climbing Stairs (Dynamic Programming) (2026-12-06)** | `Beginner` | +50 XP | [`daily_2026-12-06_q12.md`](solutions/daily/daily_2026-12-06_q12.md) | ✅ Verified |
+| 13 | `🔥 Daily Quests` | **🔥 Quest 13: Majority Element (Boyer-Moore Voting) (2026-12-06)** | `Intermediate` | +55 XP | [`daily_2026-12-06_q13.md`](solutions/daily/daily_2026-12-06_q13.md) | ✅ Verified |
+| 14 | `🔥 Daily Quests` | **🔥 Quest 14: Valid Matching Parentheses (2026-12-06)** | `Intermediate` | +50 XP | [`daily_2026-12-06_q14.md`](solutions/daily/daily_2026-12-06_q14.md) | ✅ Verified |
+| 15 | `🔥 Daily Quests` | **🔥 Quest 15: Top K Frequent Elements (2026-12-06)** | `Intermediate` | +55 XP | [`daily_2026-12-06_q15.md`](solutions/daily/daily_2026-12-06_q15.md) | ✅ Verified |
+| 16 | `🔥 Daily Quests` | **🔥 Quest 16: Safe Default Arguments Trap (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q16.md`](solutions/daily/daily_2026-12-06_q16.md) | ✅ Verified |
+| 17 | `🔥 Daily Quests` | **🔥 Quest 17: Fix the Sublist Chunker (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q17.md`](solutions/daily/daily_2026-12-06_q17.md) | ✅ Verified |
+| 18 | `🔥 Daily Quests` | **🔥 Quest 18: Deep Flatten Arbitrary Nesting (2026-12-06)** | `Intermediate` | +50 XP | [`daily_2026-12-06_q18.md`](solutions/daily/daily_2026-12-06_q18.md) | ✅ Verified |
+| 19 | `🔥 Daily Quests` | **🔥 Quest 19: Invert Dictionary Keys and Values (2026-12-06)** | `Beginner` | +35 XP | [`daily_2026-12-06_q19.md`](solutions/daily/daily_2026-12-06_q19.md) | ✅ Verified |
+| 20 | `🔥 Daily Quests` | **🔥 Quest 20: Transpose 2D Matrix (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q20.md`](solutions/daily/daily_2026-12-06_q20.md) | ✅ Verified |
+| 21 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Domain Names (Regex) (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q21.md`](solutions/daily/daily_2026-12-06_q21.md) | ✅ Verified |
+| 22 | `🔥 Daily Quests` | **🔥 Quest 22: Extract Markdown Image URLs (Regex) (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q22.md`](solutions/daily/daily_2026-12-06_q22.md) | ✅ Verified |
+| 23 | `🔥 Daily Quests` | **🔥 Quest 23: Extract ISO Dates (Regex) (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q23.md`](solutions/daily/daily_2026-12-06_q23.md) | ✅ Verified |
+| 24 | `🔥 Daily Quests` | **🔥 Quest 24: Validate IPv4 Addresses (Regex) (2026-12-06)** | `Intermediate` | +45 XP | [`daily_2026-12-06_q24.md`](solutions/daily/daily_2026-12-06_q24.md) | ✅ Verified |
+| 25 | `🔥 Daily Quests` | **🔥 Quest 25: Extract Markdown Links (Regex) (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q25.md`](solutions/daily/daily_2026-12-06_q25.md) | ✅ Verified |
+| 26 | `🔥 Daily Quests` | **🔥 Quest 26: Find Duplicate Emails (SQL) (2026-12-06)** | `Beginner` | +45 XP | [`daily_2026-12-06_q26.md`](solutions/daily/daily_2026-12-06_q26.md) | ✅ Verified |
+| 27 | `🔥 Daily Quests` | **🔥 Quest 27: High-Value Top Spenders (SQL) (2026-12-06)** | `Intermediate` | +45 XP | [`daily_2026-12-06_q27.md`](solutions/daily/daily_2026-12-06_q27.md) | ✅ Verified |
+| 28 | `🔥 Daily Quests` | **🔥 Quest 28: Second Highest Salary (SQL) (2026-12-06)** | `Intermediate` | +50 XP | [`daily_2026-12-06_q28.md`](solutions/daily/daily_2026-12-06_q28.md) | ✅ Verified |
+| 29 | `🔥 Daily Quests` | **🔥 Quest 29: Average Salary by Department (SQL) (2026-12-06)** | `Intermediate` | +50 XP | [`daily_2026-12-06_q29.md`](solutions/daily/daily_2026-12-06_q29.md) | ✅ Verified |
+| 30 | `🔥 Daily Quests` | **🔥 Quest 30: Unix Permissions Translator (2026-12-06)** | `Beginner` | +40 XP | [`daily_2026-12-06_q30.md`](solutions/daily/daily_2026-12-06_q30.md) | ✅ Verified |
+| 31 | `🔥 Daily Quests` | **🔥 Quest 1: Merge Two Sorted Arrays (2026-12-12)** | `Beginner` | +45 XP | [`daily_2026-12-12_q1.md`](solutions/daily/daily_2026-12-12_q1.md) | ✅ Verified |
 
 ---
 
@@ -346,4 +74,4 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-*Generated automatically by [DevQuest TUI](https://github.com/meenuth047/devquest-solutions) on 2026-12-11*
+*Generated automatically by [DevQuest TUI](https://github.com/Meenuth047/devquest-solutions) on 2026-12-12*
