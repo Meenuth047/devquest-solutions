@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Byte Sorcerer (Level 10)
-- **Total XP**: 1955 pts
+- **Total XP**: 2005 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 43
+- **Total Quests Solved**: 44
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 43 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 44 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (43 Completed)
+### 📁 Solved Quests Directory (44 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -71,6 +71,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 41 | `🔥 Daily Quests` | **🔥 Quest 11: Maximum Subarray (Kadane's Algorithm) (2026-12-12)** | `Intermediate` | +55 XP | [`daily_2026-12-12_q11.md`](solutions/daily/daily_2026-12-12_q11.md) | ✅ Verified |
 | 42 | `🔥 Daily Quests` | **🔥 Quest 12: Climbing Stairs (Dynamic Programming) (2026-12-12)** | `Beginner` | +50 XP | [`daily_2026-12-12_q12.md`](solutions/daily/daily_2026-12-12_q12.md) | ✅ Verified |
 | 43 | `🔥 Daily Quests` | **🔥 Quest 13: Majority Element (Boyer-Moore Voting) (2026-12-12)** | `Intermediate` | +55 XP | [`daily_2026-12-12_q13.md`](solutions/daily/daily_2026-12-12_q13.md) | ✅ Verified |
+| 44 | `🔥 Daily Quests` | **🔥 Quest 14: Valid Matching Parentheses (2026-12-12)** | `Intermediate` | +50 XP | [`daily_2026-12-12_q14.md`](solutions/daily/daily_2026-12-12_q14.md) | ✅ Verified |
 
 ---
 
