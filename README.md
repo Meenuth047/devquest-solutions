@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Byte Sorcerer (Level 12)
-- **Total XP**: 2560 pts
+- **Total XP**: 2610 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 57
+- **Total Quests Solved**: 58
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 57 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 58 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (57 Completed)
+### 📁 Solved Quests Directory (58 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -85,6 +85,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 55 | `🔥 Daily Quests` | **🔥 Quest 25: Extract Markdown Links (Regex) (2026-12-12)** | `Beginner` | +40 XP | [`daily_2026-12-12_q25.md`](solutions/daily/daily_2026-12-12_q25.md) | ✅ Verified |
 | 56 | `🔥 Daily Quests` | **🔥 Quest 26: Find Duplicate Emails (SQL) (2026-12-12)** | `Beginner` | +45 XP | [`daily_2026-12-12_q26.md`](solutions/daily/daily_2026-12-12_q26.md) | ✅ Verified |
 | 57 | `🔥 Daily Quests` | **🔥 Quest 27: High-Value Top Spenders (SQL) (2026-12-12)** | `Intermediate` | +45 XP | [`daily_2026-12-12_q27.md`](solutions/daily/daily_2026-12-12_q27.md) | ✅ Verified |
+| 58 | `🔥 Daily Quests` | **🔥 Quest 28: Second Highest Salary (SQL) (2026-12-12)** | `Intermediate` | +50 XP | [`daily_2026-12-12_q28.md`](solutions/daily/daily_2026-12-12_q28.md) | ✅ Verified |
 
 ---
 
