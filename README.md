@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Byte Sorcerer (Level 14)
-- **Total XP**: 3065 pts
+- **Total XP**: 3115 pts
 - **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 68
+- **Total Quests Solved**: 69
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 68 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 69 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (68 Completed)
+### 📁 Solved Quests Directory (69 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -96,6 +96,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 66 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2026-12-13)** | `Intermediate` | +55 XP | [`daily_2026-12-13_q6.md`](solutions/daily/daily_2026-12-13_q6.md) | ✅ Verified |
 | 67 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-12-13)** | `Beginner` | +40 XP | [`daily_2026-12-13_q7.md`](solutions/daily/daily_2026-12-13_q7.md) | ✅ Verified |
 | 68 | `🔥 Daily Quests` | **🔥 Quest 8: Missing Number in Range [0, n] (2026-12-13)** | `Beginner` | +45 XP | [`daily_2026-12-13_q8.md`](solutions/daily/daily_2026-12-13_q8.md) | ✅ Verified |
+| 69 | `🔥 Daily Quests` | **🔥 Quest 9: Find Peak Element (Binary Search) (2026-12-13)** | `Intermediate` | +50 XP | [`daily_2026-12-13_q9.md`](solutions/daily/daily_2026-12-13_q9.md) | ✅ Verified |
 
 ---
 
