@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Byte Sorcerer (Level 14)
-- **Total XP**: 3245 pts
+- **Total XP**: 3295 pts
 - **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 72
+- **Total Quests Solved**: 73
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 72 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 73 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (72 Completed)
+### 📁 Solved Quests Directory (73 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -100,6 +100,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 70 | `🔥 Daily Quests` | **🔥 Quest 10: Check Power of Two (2026-12-13)** | `Beginner` | +35 XP | [`daily_2026-12-13_q10.md`](solutions/daily/daily_2026-12-13_q10.md) | ✅ Verified |
 | 71 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Hex Color Codes (Regex) (2026-12-13)** | `Beginner` | +40 XP | [`daily_2026-12-13_q21.md`](solutions/daily/daily_2026-12-13_q21.md) | ✅ Verified |
 | 72 | `🔥 Daily Quests` | **🔥 Quest 11: Product of Array Except Self (2026-12-13)** | `Intermediate` | +55 XP | [`daily_2026-12-13_q11.md`](solutions/daily/daily_2026-12-13_q11.md) | ✅ Verified |
+| 73 | `🔥 Daily Quests` | **🔥 Quest 12: Best Time to Buy and Sell Stock (2026-12-13)** | `Beginner` | +50 XP | [`daily_2026-12-13_q12.md`](solutions/daily/daily_2026-12-13_q12.md) | ✅ Verified |
 
 ---
 
