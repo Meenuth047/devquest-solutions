@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Byte Sorcerer (Level 13)
-- **Total XP**: 2980 pts
+- **Total XP**: 3020 pts
 - **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 66
+- **Total Quests Solved**: 67
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 66 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 67 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (66 Completed)
+### 📁 Solved Quests Directory (67 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -94,6 +94,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 64 | `🔥 Daily Quests` | **🔥 Quest 4: Roman Numeral to Integer (2026-12-13)** | `Beginner` | +45 XP | [`daily_2026-12-13_q4.md`](solutions/daily/daily_2026-12-13_q4.md) | ✅ Verified |
 | 65 | `🔥 Daily Quests` | **🔥 Quest 5: First Unique Character Index (2026-12-13)** | `Beginner` | +40 XP | [`daily_2026-12-13_q5.md`](solutions/daily/daily_2026-12-13_q5.md) | ✅ Verified |
 | 66 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2026-12-13)** | `Intermediate` | +55 XP | [`daily_2026-12-13_q6.md`](solutions/daily/daily_2026-12-13_q6.md) | ✅ Verified |
+| 67 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2026-12-13)** | `Beginner` | +40 XP | [`daily_2026-12-13_q7.md`](solutions/daily/daily_2026-12-13_q7.md) | ✅ Verified |
 
 ---
 
