@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 16)
-- **Total XP**: 3980 pts
+- **Total XP**: 4020 pts
 - **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 89
+- **Total Quests Solved**: 90
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 89 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 90 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (89 Completed)
+### 📁 Solved Quests Directory (90 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -117,6 +117,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 87 | `🔥 Daily Quests` | **🔥 Quest 27: Count Orders by Status (SQL) (2026-12-13)** | `Beginner` | +40 XP | [`daily_2026-12-13_q27.md`](solutions/daily/daily_2026-12-13_q27.md) | ✅ Verified |
 | 88 | `🔥 Daily Quests` | **🔥 Quest 28: Customers Who Never Order (SQL) (2026-12-13)** | `Beginner` | +45 XP | [`daily_2026-12-13_q28.md`](solutions/daily/daily_2026-12-13_q28.md) | ✅ Verified |
 | 89 | `🔥 Daily Quests` | **🔥 Quest 29: Top 3 Student Scores (SQL) (2026-12-13)** | `Beginner` | +45 XP | [`daily_2026-12-13_q29.md`](solutions/daily/daily_2026-12-13_q29.md) | ✅ Verified |
+| 90 | `🔥 Daily Quests` | **🔥 Quest 30: Deduplicate List Preserving Order (2026-12-13)** | `Beginner` | +40 XP | [`daily_2026-12-13_q30.md`](solutions/daily/daily_2026-12-13_q30.md) | ✅ Verified |
 
 ---
 
