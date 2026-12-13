@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 15)
-- **Total XP**: 3485 pts
+- **Total XP**: 3525 pts
 - **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 77
+- **Total Quests Solved**: 78
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 77 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 78 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (77 Completed)
+### 📁 Solved Quests Directory (78 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -105,6 +105,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 75 | `🔥 Daily Quests` | **🔥 Quest 14: Merge Overlapping Intervals (2026-12-13)** | `Intermediate` | +55 XP | [`daily_2026-12-13_q14.md`](solutions/daily/daily_2026-12-13_q14.md) | ✅ Verified |
 | 76 | `🔥 Daily Quests` | **🔥 Quest 15: Simulate LRU Cache Accesses (2026-12-13)** | `Intermediate` | +55 XP | [`daily_2026-12-13_q15.md`](solutions/daily/daily_2026-12-13_q15.md) | ✅ Verified |
 | 77 | `🔥 Daily Quests` | **🔥 Quest 16: Safe List Element Removal (2026-12-13)** | `Beginner` | +35 XP | [`daily_2026-12-13_q16.md`](solutions/daily/daily_2026-12-13_q16.md) | ✅ Verified |
+| 78 | `🔥 Daily Quests` | **🔥 Quest 17: Word Frequency Counter (2026-12-13)** | `Beginner` | +40 XP | [`daily_2026-12-13_q17.md`](solutions/daily/daily_2026-12-13_q17.md) | ✅ Verified |
 
 ---
 
