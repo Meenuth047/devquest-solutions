@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Byte Sorcerer (Level 12)
-- **Total XP**: 2700 pts
-- **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 60
+- **Total XP**: 2745 pts
+- **Daily Streak**: 2 Days 🔥
+- **Total Quests Solved**: 61
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 60 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 61 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (60 Completed)
+### 📁 Solved Quests Directory (61 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -88,6 +88,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 58 | `🔥 Daily Quests` | **🔥 Quest 28: Second Highest Salary (SQL) (2026-12-12)** | `Intermediate` | +50 XP | [`daily_2026-12-12_q28.md`](solutions/daily/daily_2026-12-12_q28.md) | ✅ Verified |
 | 59 | `🔥 Daily Quests` | **🔥 Quest 29: Average Salary by Department (SQL) (2026-12-12)** | `Intermediate` | +50 XP | [`daily_2026-12-12_q29.md`](solutions/daily/daily_2026-12-12_q29.md) | ✅ Verified |
 | 60 | `🔥 Daily Quests` | **🔥 Quest 30: Unix Permissions Translator (2026-12-12)** | `Beginner` | +40 XP | [`daily_2026-12-12_q30.md`](solutions/daily/daily_2026-12-12_q30.md) | ✅ Verified |
+| 61 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2026-12-13)** | `Beginner` | +45 XP | [`daily_2026-12-13_q1.md`](solutions/daily/daily_2026-12-13_q1.md) | ✅ Verified |
 
 ---
 
@@ -103,4 +104,4 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-*Generated automatically by [DevQuest TUI](https://github.com/Meenuth047/devquest-solutions) on 2026-12-12*
+*Generated automatically by [DevQuest TUI](https://github.com/Meenuth047/devquest-solutions) on 2026-12-13*
