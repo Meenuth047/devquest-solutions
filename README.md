@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 45)
-- **Total XP**: 15755 pts
+- **Total XP**: 15800 pts
 - **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 360
+- **Total Quests Solved**: 361
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 344 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 345 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (360 Completed)
+### 📁 Solved Quests Directory (361 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -388,6 +388,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 358 | `🔥 Daily Quests` | **🔥 Quest 25: Validate US Phone Numbers (Regex) (2026-12-15)** | `Beginner` | +40 XP | [`daily_2026-12-15_q25.md`](solutions/daily/daily_2026-12-15_q25.md) | ✅ Verified |
 | 359 | `🔥 Daily Quests` | **🔥 Quest 26: Products with High Stock (SQL) (2026-12-15)** | `Beginner` | +40 XP | [`daily_2026-12-15_q26.md`](solutions/daily/daily_2026-12-15_q26.md) | ✅ Verified |
 | 360 | `🔥 Daily Quests` | **🔥 Quest 27: Count Orders by Status (SQL) (2026-12-15)** | `Beginner` | +40 XP | [`daily_2026-12-15_q27.md`](solutions/daily/daily_2026-12-15_q27.md) | ✅ Verified |
+| 361 | `🔥 Daily Quests` | **🔥 Quest 28: Customers Who Never Order (SQL) (2026-12-15)** | `Beginner` | +45 XP | [`daily_2026-12-15_q28.md`](solutions/daily/daily_2026-12-15_q28.md) | ✅ Verified |
 
 ---
 
