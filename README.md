@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 43)
-- **Total XP**: 14790 pts
+- **Total XP**: 14845 pts
 - **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 338
+- **Total Quests Solved**: 339
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 322 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 323 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (338 Completed)
+### 📁 Solved Quests Directory (339 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -366,6 +366,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 336 | `🔥 Daily Quests` | **🔥 Quest 3: Container With Most Water (2026-12-15)** | `Intermediate` | +55 XP | [`daily_2026-12-15_q3.md`](solutions/daily/daily_2026-12-15_q3.md) | ✅ Verified |
 | 337 | `🔥 Daily Quests` | **🔥 Quest 4: Roman Numeral to Integer (2026-12-15)** | `Beginner` | +45 XP | [`daily_2026-12-15_q4.md`](solutions/daily/daily_2026-12-15_q4.md) | ✅ Verified |
 | 338 | `🔥 Daily Quests` | **🔥 Quest 5: First Unique Character Index (2026-12-15)** | `Beginner` | +40 XP | [`daily_2026-12-15_q5.md`](solutions/daily/daily_2026-12-15_q5.md) | ✅ Verified |
+| 339 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2026-12-15)** | `Intermediate` | +55 XP | [`daily_2026-12-15_q6.md`](solutions/daily/daily_2026-12-15_q6.md) | ✅ Verified |
 
 ---
 
