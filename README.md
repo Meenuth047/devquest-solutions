@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 44)
-- **Total XP**: 15165 pts
+- **Total XP**: 15220 pts
 - **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 346
+- **Total Quests Solved**: 347
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 330 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 331 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (346 Completed)
+### 📁 Solved Quests Directory (347 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -374,6 +374,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 344 | `🔥 Daily Quests` | **🔥 Quest 11: Product of Array Except Self (2026-12-15)** | `Intermediate` | +55 XP | [`daily_2026-12-15_q11.md`](solutions/daily/daily_2026-12-15_q11.md) | ✅ Verified |
 | 345 | `🔥 Daily Quests` | **🔥 Quest 12: Best Time to Buy and Sell Stock (2026-12-15)** | `Beginner` | +50 XP | [`daily_2026-12-15_q12.md`](solutions/daily/daily_2026-12-15_q12.md) | ✅ Verified |
 | 346 | `🔥 Daily Quests` | **🔥 Quest 13: Find Pivot Index (Prefix Sums) (2026-12-15)** | `Intermediate` | +45 XP | [`daily_2026-12-15_q13.md`](solutions/daily/daily_2026-12-15_q13.md) | ✅ Verified |
+| 347 | `🔥 Daily Quests` | **🔥 Quest 14: Merge Overlapping Intervals (2026-12-15)** | `Intermediate` | +55 XP | [`daily_2026-12-15_q14.md`](solutions/daily/daily_2026-12-15_q14.md) | ✅ Verified |
 
 ---
 
