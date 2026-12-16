@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 48)
-- **Total XP**: 17050 pts
+- **Total XP**: 17095 pts
 - **Daily Streak**: 3 Days 🔥
-- **Total Quests Solved**: 389
+- **Total Quests Solved**: 390
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 373 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 374 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (389 Completed)
+### 📁 Solved Quests Directory (390 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -417,6 +417,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 387 | `🔥 Daily Quests` | **🔥 Quest 24: Validate IPv4 Addresses (Regex) (2026-12-16)** | `Intermediate` | +45 XP | [`daily_2026-12-16_q24.md`](solutions/daily/daily_2026-12-16_q24.md) | ✅ Verified |
 | 388 | `🔥 Daily Quests` | **🔥 Quest 25: Extract Markdown Links (Regex) (2026-12-16)** | `Beginner` | +40 XP | [`daily_2026-12-16_q25.md`](solutions/daily/daily_2026-12-16_q25.md) | ✅ Verified |
 | 389 | `🔥 Daily Quests` | **🔥 Quest 26: Find Duplicate Emails (SQL) (2026-12-16)** | `Beginner` | +45 XP | [`daily_2026-12-16_q26.md`](solutions/daily/daily_2026-12-16_q26.md) | ✅ Verified |
+| 390 | `🔥 Daily Quests` | **🔥 Quest 27: High-Value Top Spenders (SQL) (2026-12-16)** | `Intermediate` | +45 XP | [`daily_2026-12-16_q27.md`](solutions/daily/daily_2026-12-16_q27.md) | ✅ Verified |
 
 ---
 
