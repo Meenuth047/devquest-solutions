@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 46)
-- **Total XP**: 16245 pts
+- **Total XP**: 16285 pts
 - **Daily Streak**: 3 Days 🔥
-- **Total Quests Solved**: 371
+- **Total Quests Solved**: 372
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 355 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 356 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (371 Completed)
+### 📁 Solved Quests Directory (372 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -399,6 +399,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 369 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-12-16)** | `Beginner` | +45 XP | [`daily_2026-12-16_q6.md`](solutions/daily/daily_2026-12-16_q6.md) | ✅ Verified |
 | 370 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-12-16)** | `Beginner` | +45 XP | [`daily_2026-12-16_q7.md`](solutions/daily/daily_2026-12-16_q7.md) | ✅ Verified |
 | 371 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-12-16)** | `Intermediate` | +55 XP | [`daily_2026-12-16_q8.md`](solutions/daily/daily_2026-12-16_q8.md) | ✅ Verified |
+| 372 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-12-16)** | `Beginner` | +40 XP | [`daily_2026-12-16_q9.md`](solutions/daily/daily_2026-12-16_q9.md) | ✅ Verified |
 
 ---
 
