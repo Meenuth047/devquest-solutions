@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 47)
-- **Total XP**: 16675 pts
+- **Total XP**: 16725 pts
 - **Daily Streak**: 3 Days 🔥
-- **Total Quests Solved**: 380
+- **Total Quests Solved**: 381
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 364 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 365 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (380 Completed)
+### 📁 Solved Quests Directory (381 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -408,6 +408,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 378 | `🔥 Daily Quests` | **🔥 Quest 15: Top K Frequent Elements (2026-12-16)** | `Intermediate` | +55 XP | [`daily_2026-12-16_q15.md`](solutions/daily/daily_2026-12-16_q15.md) | ✅ Verified |
 | 379 | `🔥 Daily Quests` | **🔥 Quest 16: Safe Default Arguments Trap (2026-12-16)** | `Beginner` | +40 XP | [`daily_2026-12-16_q16.md`](solutions/daily/daily_2026-12-16_q16.md) | ✅ Verified |
 | 380 | `🔥 Daily Quests` | **🔥 Quest 17: Fix the Sublist Chunker (2026-12-16)** | `Beginner` | +40 XP | [`daily_2026-12-16_q17.md`](solutions/daily/daily_2026-12-16_q17.md) | ✅ Verified |
+| 381 | `🔥 Daily Quests` | **🔥 Quest 18: Deep Flatten Arbitrary Nesting (2026-12-16)** | `Intermediate` | +50 XP | [`daily_2026-12-16_q18.md`](solutions/daily/daily_2026-12-16_q18.md) | ✅ Verified |
 
 ---
 
