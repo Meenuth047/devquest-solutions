@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 49)
-- **Total XP**: 17685 pts
+- **Total XP**: 17740 pts
 - **Daily Streak**: 4 Days 🔥
-- **Total Quests Solved**: 403
+- **Total Quests Solved**: 404
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 387 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 388 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (403 Completed)
+### 📁 Solved Quests Directory (404 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -431,6 +431,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 401 | `🔥 Daily Quests` | **🔥 Quest 8: Missing Number in Range [0, n] (2026-12-17)** | `Beginner` | +45 XP | [`daily_2026-12-17_q8.md`](solutions/daily/daily_2026-12-17_q8.md) | ✅ Verified |
 | 402 | `🔥 Daily Quests` | **🔥 Quest 9: Find Peak Element (Binary Search) (2026-12-17)** | `Intermediate` | +50 XP | [`daily_2026-12-17_q9.md`](solutions/daily/daily_2026-12-17_q9.md) | ✅ Verified |
 | 403 | `🔥 Daily Quests` | **🔥 Quest 10: Check Power of Two (2026-12-17)** | `Beginner` | +35 XP | [`daily_2026-12-17_q10.md`](solutions/daily/daily_2026-12-17_q10.md) | ✅ Verified |
+| 404 | `🔥 Daily Quests` | **🔥 Quest 11: Product of Array Except Self (2026-12-17)** | `Intermediate` | +55 XP | [`daily_2026-12-17_q11.md`](solutions/daily/daily_2026-12-17_q11.md) | ✅ Verified |
 
 ---
 
