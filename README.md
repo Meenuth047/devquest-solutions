@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 49)
-- **Total XP**: 17740 pts
+- **Total XP**: 17790 pts
 - **Daily Streak**: 4 Days 🔥
-- **Total Quests Solved**: 404
+- **Total Quests Solved**: 405
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 388 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 389 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (404 Completed)
+### 📁 Solved Quests Directory (405 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -432,6 +432,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 402 | `🔥 Daily Quests` | **🔥 Quest 9: Find Peak Element (Binary Search) (2026-12-17)** | `Intermediate` | +50 XP | [`daily_2026-12-17_q9.md`](solutions/daily/daily_2026-12-17_q9.md) | ✅ Verified |
 | 403 | `🔥 Daily Quests` | **🔥 Quest 10: Check Power of Two (2026-12-17)** | `Beginner` | +35 XP | [`daily_2026-12-17_q10.md`](solutions/daily/daily_2026-12-17_q10.md) | ✅ Verified |
 | 404 | `🔥 Daily Quests` | **🔥 Quest 11: Product of Array Except Self (2026-12-17)** | `Intermediate` | +55 XP | [`daily_2026-12-17_q11.md`](solutions/daily/daily_2026-12-17_q11.md) | ✅ Verified |
+| 405 | `🔥 Daily Quests` | **🔥 Quest 12: Best Time to Buy and Sell Stock (2026-12-17)** | `Beginner` | +50 XP | [`daily_2026-12-17_q12.md`](solutions/daily/daily_2026-12-17_q12.md) | ✅ Verified |
 
 ---
 
