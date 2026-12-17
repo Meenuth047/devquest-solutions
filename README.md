@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 50)
-- **Total XP**: 18020 pts
+- **Total XP**: 18060 pts
 - **Daily Streak**: 4 Days 🔥
-- **Total Quests Solved**: 410
+- **Total Quests Solved**: 411
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 394 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 395 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (410 Completed)
+### 📁 Solved Quests Directory (411 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -438,6 +438,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 408 | `🔥 Daily Quests` | **🔥 Quest 15: Simulate LRU Cache Accesses (2026-12-17)** | `Intermediate` | +55 XP | [`daily_2026-12-17_q15.md`](solutions/daily/daily_2026-12-17_q15.md) | ✅ Verified |
 | 409 | `🔥 Daily Quests` | **🔥 Quest 16: Safe List Element Removal (2026-12-17)** | `Beginner` | +35 XP | [`daily_2026-12-17_q16.md`](solutions/daily/daily_2026-12-17_q16.md) | ✅ Verified |
 | 410 | `🔥 Daily Quests` | **🔥 Quest 17: Word Frequency Counter (2026-12-17)** | `Beginner` | +40 XP | [`daily_2026-12-17_q17.md`](solutions/daily/daily_2026-12-17_q17.md) | ✅ Verified |
+| 411 | `🔥 Daily Quests` | **🔥 Quest 18: Safe Nested Dictionary Lookup (2026-12-17)** | `Beginner` | +40 XP | [`daily_2026-12-17_q18.md`](solutions/daily/daily_2026-12-17_q18.md) | ✅ Verified |
 
 ---
 
