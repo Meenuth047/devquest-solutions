@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 50)
-- **Total XP**: 18100 pts
+- **Total XP**: 18140 pts
 - **Daily Streak**: 4 Days 🔥
-- **Total Quests Solved**: 412
+- **Total Quests Solved**: 413
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 396 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 397 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (412 Completed)
+### 📁 Solved Quests Directory (413 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -440,6 +440,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 410 | `🔥 Daily Quests` | **🔥 Quest 17: Word Frequency Counter (2026-12-17)** | `Beginner` | +40 XP | [`daily_2026-12-17_q17.md`](solutions/daily/daily_2026-12-17_q17.md) | ✅ Verified |
 | 411 | `🔥 Daily Quests` | **🔥 Quest 18: Safe Nested Dictionary Lookup (2026-12-17)** | `Beginner` | +40 XP | [`daily_2026-12-17_q18.md`](solutions/daily/daily_2026-12-17_q18.md) | ✅ Verified |
 | 412 | `🔥 Daily Quests` | **🔥 Quest 19: Merge Dictionaries with Value Summing (2026-12-17)** | `Beginner` | +40 XP | [`daily_2026-12-17_q19.md`](solutions/daily/daily_2026-12-17_q19.md) | ✅ Verified |
+| 413 | `🔥 Daily Quests` | **🔥 Quest 20: Run-Length String Encoding (2026-12-17)** | `Beginner` | +40 XP | [`daily_2026-12-17_q20.md`](solutions/daily/daily_2026-12-17_q20.md) | ✅ Verified |
 
 ---
 
