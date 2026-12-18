@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 53)
-- **Total XP**: 19470 pts
+- **Total XP**: 19510 pts
 - **Daily Streak**: 5 Days 🔥
-- **Total Quests Solved**: 443
+- **Total Quests Solved**: 444
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 427 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 428 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (443 Completed)
+### 📁 Solved Quests Directory (444 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -471,6 +471,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 441 | `🔥 Daily Quests` | **🔥 Quest 18: Deep Flatten Arbitrary Nesting (2026-12-18)** | `Intermediate` | +50 XP | [`daily_2026-12-18_q18.md`](solutions/daily/daily_2026-12-18_q18.md) | ✅ Verified |
 | 442 | `🔥 Daily Quests` | **🔥 Quest 19: Invert Dictionary Keys and Values (2026-12-18)** | `Beginner` | +35 XP | [`daily_2026-12-18_q19.md`](solutions/daily/daily_2026-12-18_q19.md) | ✅ Verified |
 | 443 | `🔥 Daily Quests` | **🔥 Quest 20: Transpose 2D Matrix (2026-12-18)** | `Beginner` | +40 XP | [`daily_2026-12-18_q20.md`](solutions/daily/daily_2026-12-18_q20.md) | ✅ Verified |
+| 444 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Domain Names (Regex) (2026-12-18)** | `Beginner` | +40 XP | [`daily_2026-12-18_q21.md`](solutions/daily/daily_2026-12-18_q21.md) | ✅ Verified |
 
 ---
 
