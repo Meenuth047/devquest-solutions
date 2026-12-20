@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 20)
-- **Total XP**: 5330 pts
+- **Total XP**: 5370 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 119
+- **Total Quests Solved**: 120
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 119 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 120 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (119 Completed)
+### 📁 Solved Quests Directory (120 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -147,6 +147,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 117 | `🔥 Daily Quests` | **🔥 Quest 27: High-Value Top Spenders (SQL) (2026-12-20)** | `Intermediate` | +45 XP | [`daily_2026-12-20_q27.md`](solutions/daily/daily_2026-12-20_q27.md) | ✅ Verified |
 | 118 | `🔥 Daily Quests` | **🔥 Quest 28: Second Highest Salary (SQL) (2026-12-20)** | `Intermediate` | +50 XP | [`daily_2026-12-20_q28.md`](solutions/daily/daily_2026-12-20_q28.md) | ✅ Verified |
 | 119 | `🔥 Daily Quests` | **🔥 Quest 29: Average Salary by Department (SQL) (2026-12-20)** | `Intermediate` | +50 XP | [`daily_2026-12-20_q29.md`](solutions/daily/daily_2026-12-20_q29.md) | ✅ Verified |
+| 120 | `🔥 Daily Quests` | **🔥 Quest 30: Unix Permissions Translator (2026-12-20)** | `Beginner` | +40 XP | [`daily_2026-12-20_q30.md`](solutions/daily/daily_2026-12-20_q30.md) | ✅ Verified |
 
 ---
 
