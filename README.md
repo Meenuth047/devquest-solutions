@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 20)
-- **Total XP**: 5100 pts
+- **Total XP**: 5140 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 114
+- **Total Quests Solved**: 115
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 114 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 115 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (114 Completed)
+### 📁 Solved Quests Directory (115 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -142,6 +142,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 112 | `🔥 Daily Quests` | **🔥 Quest 22: Extract Markdown Image URLs (Regex) (2026-12-20)** | `Beginner` | +40 XP | [`daily_2026-12-20_q22.md`](solutions/daily/daily_2026-12-20_q22.md) | ✅ Verified |
 | 113 | `🔥 Daily Quests` | **🔥 Quest 23: Extract ISO Dates (Regex) (2026-12-20)** | `Beginner` | +40 XP | [`daily_2026-12-20_q23.md`](solutions/daily/daily_2026-12-20_q23.md) | ✅ Verified |
 | 114 | `🔥 Daily Quests` | **🔥 Quest 24: Validate IPv4 Addresses (Regex) (2026-12-20)** | `Intermediate` | +45 XP | [`daily_2026-12-20_q24.md`](solutions/daily/daily_2026-12-20_q24.md) | ✅ Verified |
+| 115 | `🔥 Daily Quests` | **🔥 Quest 25: Extract Markdown Links (Regex) (2026-12-20)** | `Beginner` | +40 XP | [`daily_2026-12-20_q25.md`](solutions/daily/daily_2026-12-20_q25.md) | ✅ Verified |
 
 ---
 
