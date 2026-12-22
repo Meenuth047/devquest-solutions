@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 59)
-- **Total XP**: 22720 pts
+- **Total XP**: 22760 pts
 - **Daily Streak**: 2 Days 🔥
-- **Total Quests Solved**: 517
+- **Total Quests Solved**: 518
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 501 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 502 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (517 Completed)
+### 📁 Solved Quests Directory (518 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -545,6 +545,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 515 | `🔥 Daily Quests` | **🔥 Quest 2: Move Zeroes in Place (2026-12-22)** | `Beginner` | +45 XP | [`daily_2026-12-22_q2.md`](solutions/daily/daily_2026-12-22_q2.md) | ✅ Verified |
 | 516 | `🔥 Daily Quests` | **🔥 Quest 3: Squares of a Sorted Array (2026-12-22)** | `Beginner` | +40 XP | [`daily_2026-12-22_q3.md`](solutions/daily/daily_2026-12-22_q3.md) | ✅ Verified |
 | 517 | `🔥 Daily Quests` | **🔥 Quest 4: Longest Common Prefix (2026-12-22)** | `Beginner` | +45 XP | [`daily_2026-12-22_q4.md`](solutions/daily/daily_2026-12-22_q4.md) | ✅ Verified |
+| 518 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-12-22)** | `Beginner` | +40 XP | [`daily_2026-12-22_q5.md`](solutions/daily/daily_2026-12-22_q5.md) | ✅ Verified |
 
 ---
 
