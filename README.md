@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 65)
-- **Total XP**: 25870 pts
+- **Total XP**: 25925 pts
 - **Daily Streak**: 4 Days 🔥
-- **Total Quests Solved**: 587
+- **Total Quests Solved**: 588
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 571 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 572 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (587 Completed)
+### 📁 Solved Quests Directory (588 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -615,6 +615,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 585 | `🔥 Daily Quests` | **🔥 Quest 12: Climbing Stairs (Dynamic Programming) (2026-12-24)** | `Beginner` | +50 XP | [`daily_2026-12-24_q12.md`](solutions/daily/daily_2026-12-24_q12.md) | ✅ Verified |
 | 586 | `🔥 Daily Quests` | **🔥 Quest 13: Majority Element (Boyer-Moore Voting) (2026-12-24)** | `Intermediate` | +55 XP | [`daily_2026-12-24_q13.md`](solutions/daily/daily_2026-12-24_q13.md) | ✅ Verified |
 | 587 | `🔥 Daily Quests` | **🔥 Quest 14: Valid Matching Parentheses (2026-12-24)** | `Intermediate` | +50 XP | [`daily_2026-12-24_q14.md`](solutions/daily/daily_2026-12-24_q14.md) | ✅ Verified |
+| 588 | `🔥 Daily Quests` | **🔥 Quest 15: Top K Frequent Elements (2026-12-24)** | `Intermediate` | +55 XP | [`daily_2026-12-24_q15.md`](solutions/daily/daily_2026-12-24_q15.md) | ✅ Verified |
 
 ---
 
