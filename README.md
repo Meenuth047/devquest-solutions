@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 65)
-- **Total XP**: 25715 pts
+- **Total XP**: 25765 pts
 - **Daily Streak**: 4 Days 🔥
-- **Total Quests Solved**: 584
+- **Total Quests Solved**: 585
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 568 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 569 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (584 Completed)
+### 📁 Solved Quests Directory (585 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -612,6 +612,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 582 | `🔥 Daily Quests` | **🔥 Quest 9: Binary Search in Sorted Array (2026-12-24)** | `Beginner` | +40 XP | [`daily_2026-12-24_q9.md`](solutions/daily/daily_2026-12-24_q9.md) | ✅ Verified |
 | 583 | `🔥 Daily Quests` | **🔥 Quest 10: Brian Kernighan's Bit Counter (2026-12-24)** | `Intermediate` | +45 XP | [`daily_2026-12-24_q10.md`](solutions/daily/daily_2026-12-24_q10.md) | ✅ Verified |
 | 584 | `🔥 Daily Quests` | **🔥 Quest 11: Maximum Subarray (Kadane's Algorithm) (2026-12-24)** | `Intermediate` | +55 XP | [`daily_2026-12-24_q11.md`](solutions/daily/daily_2026-12-24_q11.md) | ✅ Verified |
+| 585 | `🔥 Daily Quests` | **🔥 Quest 12: Climbing Stairs (Dynamic Programming) (2026-12-24)** | `Beginner` | +50 XP | [`daily_2026-12-24_q12.md`](solutions/daily/daily_2026-12-24_q12.md) | ✅ Verified |
 
 ---
 
