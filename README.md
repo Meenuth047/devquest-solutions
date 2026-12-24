@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 65)
-- **Total XP**: 25965 pts
+- **Total XP**: 26005 pts
 - **Daily Streak**: 4 Days 🔥
-- **Total Quests Solved**: 589
+- **Total Quests Solved**: 590
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 573 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 574 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (589 Completed)
+### 📁 Solved Quests Directory (590 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -617,6 +617,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 587 | `🔥 Daily Quests` | **🔥 Quest 14: Valid Matching Parentheses (2026-12-24)** | `Intermediate` | +50 XP | [`daily_2026-12-24_q14.md`](solutions/daily/daily_2026-12-24_q14.md) | ✅ Verified |
 | 588 | `🔥 Daily Quests` | **🔥 Quest 15: Top K Frequent Elements (2026-12-24)** | `Intermediate` | +55 XP | [`daily_2026-12-24_q15.md`](solutions/daily/daily_2026-12-24_q15.md) | ✅ Verified |
 | 589 | `🔥 Daily Quests` | **🔥 Quest 16: Safe Default Arguments Trap (2026-12-24)** | `Beginner` | +40 XP | [`daily_2026-12-24_q16.md`](solutions/daily/daily_2026-12-24_q16.md) | ✅ Verified |
+| 590 | `🔥 Daily Quests` | **🔥 Quest 17: Fix the Sublist Chunker (2026-12-24)** | `Beginner` | +40 XP | [`daily_2026-12-24_q17.md`](solutions/daily/daily_2026-12-24_q17.md) | ✅ Verified |
 
 ---
 
