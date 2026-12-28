@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 68)
-- **Total XP**: 27560 pts
+- **Total XP**: 27600 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 625
+- **Total Quests Solved**: 626
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 609 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 610 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (625 Completed)
+### 📁 Solved Quests Directory (626 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -653,6 +653,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 623 | `🔥 Daily Quests` | **🔥 Quest 20: Transpose 2D Matrix (2026-12-28)** | `Beginner` | +40 XP | [`daily_2026-12-28_q20.md`](solutions/daily/daily_2026-12-28_q20.md) | ✅ Verified |
 | 624 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Domain Names (Regex) (2026-12-28)** | `Beginner` | +40 XP | [`daily_2026-12-28_q21.md`](solutions/daily/daily_2026-12-28_q21.md) | ✅ Verified |
 | 625 | `🔥 Daily Quests` | **🔥 Quest 22: Extract Markdown Image URLs (Regex) (2026-12-28)** | `Beginner` | +40 XP | [`daily_2026-12-28_q22.md`](solutions/daily/daily_2026-12-28_q22.md) | ✅ Verified |
+| 626 | `🔥 Daily Quests` | **🔥 Quest 23: Extract ISO Dates (Regex) (2026-12-28)** | `Beginner` | +40 XP | [`daily_2026-12-28_q23.md`](solutions/daily/daily_2026-12-28_q23.md) | ✅ Verified |
 
 ---
 
