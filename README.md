@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 72)
-- **Total XP**: 29540 pts
+- **Total XP**: 29595 pts
 - **Daily Streak**: 3 Days 🔥
-- **Total Quests Solved**: 670
+- **Total Quests Solved**: 671
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 654 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 655 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 7/7 Quests (100%) ✅
 - **🐍 Python Mastery**: 3/3 Quests (100%) ✅
 - **🔍 SQL Detective**: 1/1 Quests (100%) ✅
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (670 Completed)
+### 📁 Solved Quests Directory (671 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -698,6 +698,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 668 | `🔥 Daily Quests` | **🔥 Quest 5: Valid Palindrome (Alphanumeric) (2026-12-30)** | `Beginner` | +40 XP | [`daily_2026-12-30_q5.md`](solutions/daily/daily_2026-12-30_q5.md) | ✅ Verified |
 | 669 | `🔥 Daily Quests` | **🔥 Quest 6: Two Sum (Hash Map O(N)) (2026-12-30)** | `Beginner` | +45 XP | [`daily_2026-12-30_q6.md`](solutions/daily/daily_2026-12-30_q6.md) | ✅ Verified |
 | 670 | `🔥 Daily Quests` | **🔥 Quest 7: Valid Anagram (2026-12-30)** | `Beginner` | +45 XP | [`daily_2026-12-30_q7.md`](solutions/daily/daily_2026-12-30_q7.md) | ✅ Verified |
+| 671 | `🔥 Daily Quests` | **🔥 Quest 8: Single Number (The XOR Trick) (2026-12-30)** | `Intermediate` | +55 XP | [`daily_2026-12-30_q8.md`](solutions/daily/daily_2026-12-30_q8.md) | ✅ Verified |
 
 ---
 
