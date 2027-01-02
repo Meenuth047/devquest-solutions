@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 23)
-- **Total XP**: 6275 pts
+- **Total XP**: 6315 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 140
+- **Total Quests Solved**: 141
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 140 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 141 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (140 Completed)
+### 📁 Solved Quests Directory (141 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -168,6 +168,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 138 | `🔥 Daily Quests` | **🔥 Quest 18: Safe Nested Dictionary Lookup (2027-01-02)** | `Beginner` | +40 XP | [`daily_2027-01-02_q18.md`](solutions/daily/daily_2027-01-02_q18.md) | ✅ Verified |
 | 139 | `🔥 Daily Quests` | **🔥 Quest 19: Merge Dictionaries with Value Summing (2027-01-02)** | `Beginner` | +40 XP | [`daily_2027-01-02_q19.md`](solutions/daily/daily_2027-01-02_q19.md) | ✅ Verified |
 | 140 | `🔥 Daily Quests` | **🔥 Quest 20: Run-Length String Encoding (2027-01-02)** | `Beginner` | +40 XP | [`daily_2027-01-02_q20.md`](solutions/daily/daily_2027-01-02_q20.md) | ✅ Verified |
+| 141 | `🔥 Daily Quests` | **🔥 Quest 21: Extract Hex Color Codes (Regex) (2027-01-02)** | `Beginner` | +40 XP | [`daily_2027-01-02_q21.md`](solutions/daily/daily_2027-01-02_q21.md) | ✅ Verified |
 
 ---
 
