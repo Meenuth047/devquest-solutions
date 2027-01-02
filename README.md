@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 21)
-- **Total XP**: 5510 pts
+- **Total XP**: 5555 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 123
+- **Total Quests Solved**: 124
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 123 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 124 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (123 Completed)
+### 📁 Solved Quests Directory (124 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -151,6 +151,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 121 | `🔥 Daily Quests` | **🔥 Quest 1: Rotate Array by K Steps (2027-01-02)** | `Beginner` | +45 XP | [`daily_2027-01-02_q1.md`](solutions/daily/daily_2027-01-02_q1.md) | ✅ Verified |
 | 122 | `🔥 Daily Quests` | **🔥 Quest 2: Reverse String in Place (2027-01-02)** | `Beginner` | +40 XP | [`daily_2027-01-02_q2.md`](solutions/daily/daily_2027-01-02_q2.md) | ✅ Verified |
 | 123 | `🔥 Daily Quests` | **🔥 Quest 3: Container With Most Water (2027-01-02)** | `Intermediate` | +55 XP | [`daily_2027-01-02_q3.md`](solutions/daily/daily_2027-01-02_q3.md) | ✅ Verified |
+| 124 | `🔥 Daily Quests` | **🔥 Quest 4: Roman Numeral to Integer (2027-01-02)** | `Beginner` | +45 XP | [`daily_2027-01-02_q4.md`](solutions/daily/daily_2027-01-02_q4.md) | ✅ Verified |
 
 ---
 
