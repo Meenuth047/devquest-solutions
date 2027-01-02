@@ -6,14 +6,14 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ### 🏆 Player Profile & Stats
 - **Rank**: Grand Architect (Level 21)
-- **Total XP**: 5690 pts
+- **Total XP**: 5735 pts
 - **Daily Streak**: 1 Days 🔥
-- **Total Quests Solved**: 127
+- **Total Quests Solved**: 128
 
 ---
 
 ### 📚 Course Mastery Progress
-- **🔥 Daily Quests**: 127 Daily Quests Completed 🔥
+- **🔥 Daily Quests**: 128 Daily Quests Completed 🔥
 - **🧠 DSA (Zero to Hero)**: 0/7 Quests (0%) ⏳
 - **🐍 Python Mastery**: 0/3 Quests (0%) ⏳
 - **🔍 SQL Detective**: 0/1 Quests (0%) ⏳
@@ -24,7 +24,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 
 ---
 
-### 📁 Solved Quests Directory (127 Completed)
+### 📁 Solved Quests Directory (128 Completed)
 
 | # | Course | Quest Title | Difficulty | Reward | Solution Code | Status |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|
@@ -155,6 +155,7 @@ Automated proof-of-work repository tracked with **DevQuest TUI**.
 | 125 | `🔥 Daily Quests` | **🔥 Quest 5: First Unique Character Index (2027-01-02)** | `Beginner` | +40 XP | [`daily_2027-01-02_q5.md`](solutions/daily/daily_2027-01-02_q5.md) | ✅ Verified |
 | 126 | `🔥 Daily Quests` | **🔥 Quest 6: Group Anagrams Together (2027-01-02)** | `Intermediate` | +55 XP | [`daily_2027-01-02_q6.md`](solutions/daily/daily_2027-01-02_q6.md) | ✅ Verified |
 | 127 | `🔥 Daily Quests` | **🔥 Quest 7: Contains Duplicate (2027-01-02)** | `Beginner` | +40 XP | [`daily_2027-01-02_q7.md`](solutions/daily/daily_2027-01-02_q7.md) | ✅ Verified |
+| 128 | `🔥 Daily Quests` | **🔥 Quest 8: Missing Number in Range [0, n] (2027-01-02)** | `Beginner` | +45 XP | [`daily_2027-01-02_q8.md`](solutions/daily/daily_2027-01-02_q8.md) | ✅ Verified |
 
 ---
 
